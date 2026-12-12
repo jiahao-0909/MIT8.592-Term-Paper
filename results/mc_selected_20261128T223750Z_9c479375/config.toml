@@ -1,0 +1,110 @@
+# Production Gillespie checks (Slurm). Sample sizes were fixed BEFORE any production simulation,
+# from the plan's power rule and the runtime pilot results/mc_pilot_20261128T223420Z_b7bb9260
+# (pilot statistics not used). Rule: n = 1e5 per (point, model) [80% power to detect a 2.3e-3
+# discrepancy at p ~ 0.07]; stratified: n/m trajectories start in each phase.
+# Statistics (pre-declared): per-phase z with solver variance; global chi-square over cells with
+# n u (1-u) >= 10; |z| > 3.5 flagged; Wilson 95% intervals for plotting only.
+name = "mc_selected"
+description = "Gillespie checks at N in {30,100} x nu in {0.01,0.1,1,10} (rates mode) plus one attempt-level point."
+root_seed = 20261128101
+chunk = 200000
+max_events = 10000000
+
+[[points]]
+id = 1
+role = "check"
+mode = "rates"
+N = 30
+s_plus = 0.3
+s_minus = -0.2
+nu = 0.01
+models = ["exp", "erl2"]
+n_per_model = 100000
+
+[[points]]
+id = 2
+role = "check"
+mode = "rates"
+N = 30
+s_plus = 0.3
+s_minus = -0.2
+nu = 0.1
+models = ["exp", "erl2"]
+n_per_model = 100000
+
+[[points]]
+id = 3
+role = "check"
+mode = "rates"
+N = 30
+s_plus = 0.3
+s_minus = -0.2
+nu = 1.0
+models = ["exp", "erl2"]
+n_per_model = 100000
+
+[[points]]
+id = 4
+role = "check"
+mode = "rates"
+N = 30
+s_plus = 0.3
+s_minus = -0.2
+nu = 10.0
+models = ["exp", "erl2"]
+n_per_model = 100000
+
+[[points]]
+id = 5
+role = "check"
+mode = "rates"
+N = 100
+s_plus = 0.3
+s_minus = -0.2
+nu = 0.01
+models = ["exp", "erl2"]
+n_per_model = 100000
+
+[[points]]
+id = 6
+role = "check"
+mode = "rates"
+N = 100
+s_plus = 0.3
+s_minus = -0.2
+nu = 0.1
+models = ["exp", "erl2"]
+n_per_model = 100000
+
+[[points]]
+id = 7
+role = "check"
+mode = "rates"
+N = 100
+s_plus = 0.3
+s_minus = -0.2
+nu = 1.0
+models = ["exp", "erl2"]
+n_per_model = 100000
+
+[[points]]
+id = 8
+role = "check"
+mode = "rates"
+N = 100
+s_plus = 0.3
+s_minus = -0.2
+nu = 10.0
+models = ["exp", "erl2"]
+n_per_model = 100000
+
+[[points]]
+id = 9
+role = "attempts_check"
+mode = "attempts"
+N = 30
+s_plus = 0.3
+s_minus = -0.2
+nu = 0.1
+models = ["exp", "erl2"]
+n_per_model = 100000

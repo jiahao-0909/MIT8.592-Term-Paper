@@ -1,0 +1,17 @@
+# Smoke example (seconds; login node OK).
+# Usage: python -m allele_memory sweep --config configs/smoke.toml
+name = "smoke"
+description = "Single smoke point N=30, s+=0.3, s-=-0.2, nu=0.1 for both residence-time models."
+
+[model]
+N = [30]
+s_plus = 0.3      # log relative fitness of the mutant in the + sign
+s_minus = -0.2    # log relative fitness of the mutant in the - sign
+models = ["exp", "erl2"]
+
+[nu]              # switching parameter; mean sign-episode duration tau = 1/nu generations
+values = [0.1]
+
+[output]
+save_full_u = true
+find_crossings = false

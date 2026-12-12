@@ -1,0 +1,35 @@
+{
+  "run_id": "nsweep_20261128T223603Z_e4962c05",
+  "name": "nsweep",
+  "config_hash": "e4962c05",
+  "summary": {
+    "n_solves": 496,
+    "all_range_ok": true,
+    "max_residual_inf": 1.6626700016786344e-12,
+    "max_p_stat_bound": 3.2044525272439183e-10,
+    "max_u_bound_grid": 3.5620690224580078e-09,
+    "n_crossings": 6,
+    "dp_min": -0.009731250956657528,
+    "dp_min_at": {
+      "N": 300,
+      "nu": 0.025118864315095808
+    },
+    "dp_max": 0.003856830468275216,
+    "dp_max_at": {
+      "N": 300,
+      "nu": 0.3981071705534973
+    },
+    "n_unresolved_grid": 0
+  },
+  "files": {
+    "config.toml": "9621e23918f470539fcc18a768e3bfecce67436832a2e6cfbaef613f07f3b86b",
+    "contrast.csv": "96ccbc5312d550e0d0db1ad1d450c55d28e5ea31518b968889183b0f7ad8cee1",
+    "crossings.csv": "8a10a0ee4e4fdc85db854482701569868e4ad6ce1e3aa38a6ca56d970920039f",
+    "limits.csv": "a2980dab6977d8ecc8eda76b34c6046593e395e224b355f4d46e72f6acc96af1",
+    "params.json": "f1a2abae4672d5c11a4d71100913a7fb476bfe8f600814dee80fe6b66ca08ba1",
+    "points.csv": "bd0a4b4df247a970562051b5becc601b850f09f82061296e0488419cdeb1af88",
+    "run_meta.json": "d54d44ac3b60f45f93f25bd387bae9e05fda251e84fa8dcb00922d6b349ec158",
+    "runtime.json": "44371467ba5c023284569503877f19b5627d92104ca57a3893a33ae5ed5e653e",
+    "versions.json": "544cc48aa92dd74b8be4f85b5b66a521fb03ab5f19fb0b78d4355e77f15f30e1"
+  }
+}

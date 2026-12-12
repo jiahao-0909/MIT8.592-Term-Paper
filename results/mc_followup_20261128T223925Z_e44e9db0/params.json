@@ -1,0 +1,23 @@
+{
+  "name": "mc_followup",
+  "description": "Independent replicate of the N=100, nu=0.01 check point with a new seed.",
+  "root_seed": 20261128303,
+  "chunk": 200000,
+  "max_events": 10000000,
+  "points": [
+    {
+      "id": 31,
+      "role": "followup_of_point5",
+      "mode": "rates",
+      "N": 100,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 0.01,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 400000
+    }
+  ]
+}

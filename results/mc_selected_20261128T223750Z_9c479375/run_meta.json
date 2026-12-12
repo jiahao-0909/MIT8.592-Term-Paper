@@ -1,0 +1,9 @@
+{
+  "run_id": "mc_selected_20261128T223750Z_9c479375",
+  "name": "mc_selected",
+  "config_hash": "9c479375",
+  "started_utc": "2026-11-28T22:37:50+00:00",
+  "force_new": false,
+  "reason": null,
+  "config_path": "configs/mc_selected.toml"
+}

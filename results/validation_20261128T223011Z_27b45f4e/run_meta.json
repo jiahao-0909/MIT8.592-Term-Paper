@@ -1,0 +1,9 @@
+{
+  "run_id": "validation_20261128T223011Z_27b45f4e",
+  "name": "validation",
+  "config_hash": "27b45f4e",
+  "started_utc": "2026-11-28T22:30:11+00:00",
+  "force_new": false,
+  "reason": null,
+  "config_path": "configs/validation.toml"
+}

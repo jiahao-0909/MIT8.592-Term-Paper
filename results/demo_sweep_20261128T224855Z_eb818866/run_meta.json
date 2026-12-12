@@ -1,0 +1,9 @@
+{
+  "run_id": "demo_sweep_20261128T224855Z_eb818866",
+  "name": "demo_sweep",
+  "config_hash": "eb818866",
+  "started_utc": "2026-11-28T22:48:55+00:00",
+  "force_new": false,
+  "reason": null,
+  "config_path": "configs/demo_sweep.toml"
+}

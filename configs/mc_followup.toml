@@ -1,0 +1,24 @@
+# Pre-declared follow-up (written before running it) of the largest cell deviation in
+# results/mc_selected_20261128T223750Z_9c479375: point 5 (N=100, nu=0.01), exp, phase +:
+# z = +3.25 (exact binomial p = 0.0012; below the pre-declared |z| > 3.5 flag; not significant
+# after Bonferroni over 66 cells; global chi-square p = 0.26).
+# Independent replicate with a NEW root seed and n = 4e5 per model (SE ~ 5e-4 for the + phase
+# stratum would detect a true bias of the observed size 0.006 at ~ 6 sigma).
+# Interpretation rule fixed in advance: replicate |z| < 3 -> sampling fluctuation;
+# |z| >= 3.5 -> investigate the simulator/solver. The original result is kept and reported.
+name = "mc_followup"
+description = "Independent replicate of the N=100, nu=0.01 check point with a new seed."
+root_seed = 20261128303
+chunk = 200000
+max_events = 10000000
+
+[[points]]
+id = 31
+role = "followup_of_point5"
+mode = "rates"
+N = 100
+s_plus = 0.3
+s_minus = -0.2
+nu = 0.01
+models = ["exp", "erl2"]
+n_per_model = 400000

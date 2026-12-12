@@ -1,0 +1,9 @@
+{
+  "run_id": "mc_followup_20261128T223925Z_e44e9db0",
+  "name": "mc_followup",
+  "config_hash": "e44e9db0",
+  "started_utc": "2026-11-28T22:39:25+00:00",
+  "force_new": false,
+  "reason": null,
+  "config_path": "configs/mc_followup.toml"
+}

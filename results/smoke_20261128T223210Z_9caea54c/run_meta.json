@@ -1,0 +1,9 @@
+{
+  "run_id": "smoke_20261128T223210Z_9caea54c",
+  "name": "smoke",
+  "config_hash": "9caea54c",
+  "started_utc": "2026-11-28T22:32:10+00:00",
+  "force_new": true,
+  "reason": "rerun after CSV formatting fix (runio._fmt)",
+  "config_path": "configs/smoke.toml"
+}

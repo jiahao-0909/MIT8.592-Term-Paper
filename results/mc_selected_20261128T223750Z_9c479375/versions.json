@@ -1,0 +1,28 @@
+{
+  "python": "3.9.25",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.4",
+  "platform": "Linux-5.14.0-741.24.1.el9_9.x86_64-x86_64-with-glibc2.34",
+  "hostname": "submit08.mit.edu",
+  "src_sha256": "d3e27750707e6ba28f537fc51df07dd50f73474be682dc78200841da92661e5a",
+  "argv": [
+    "/work/submit/jiahaohu/bio/src/allele_memory/__main__.py",
+    "simulate",
+    "--config",
+    "configs/mc_selected.toml"
+  ],
+  "threads": {
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  },
+  "slurm": {
+    "SLURM_JOB_PARTITION": "submit",
+    "SLURM_CPUS_PER_TASK": "2",
+    "SLURM_MEM_PER_NODE": "4096",
+    "SLURM_JOB_ID": "7589981",
+    "SLURM_JOB_NAME": "mc_selected",
+    "SLURM_JOB_NODELIST": "submit08"
+  }
+}

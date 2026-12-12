@@ -1,0 +1,26 @@
+{
+  "name": "demo_sweep",
+  "description": "Walkthrough example: N=20, three nu values.",
+  "model": {
+    "N": [
+      20
+    ],
+    "s_plus": 0.3,
+    "s_minus": -0.2,
+    "models": [
+      "exp",
+      "erl2"
+    ]
+  },
+  "nu": {
+    "values": [
+      0.01,
+      0.1,
+      1.0
+    ]
+  },
+  "output": {
+    "save_full_u": true,
+    "find_crossings": true
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "run_id": "mc_dp_20261128T223750Z_0a50de15",
+  "name": "mc_dp",
+  "config_hash": "0a50de15",
+  "summary": {
+    "n_points": 2,
+    "n_cells": 12,
+    "chi2_cells": 12,
+    "chi2": 11.609267043301362,
+    "chi2_pvalue": 0.4775476384908478,
+    "max_abs_z_cell": 1.9611802691970424,
+    "flagged_cells_abs_z_gt_3.5": [],
+    "min_binom_p": 0.0501208546838004,
+    "total_censored": 0,
+    "incomplete_points": [],
+    "wall_seconds": 37.86259165301453,
+    "dp_checks": [
+      [
+        21,
+        0.039810717055349734,
+        -0.009209999999999996,
+        -0.009208372872665474,
+        -0.0013680588130295975,
+        -7.7661682771034295
+      ],
+      [
+        22,
+        0.7943282347242815,
+        0.001637522194987251,
+        0.0013191640371871122,
+        1.2072756974587715,
+        6.203864550159032
+      ]
+    ]
+  },
+  "files": {
+    "config.toml": "d9de63cb81e7602dc5442d2d00220477bfb810e3987e520ac9e04004f298596a",
+    "mc_cells.csv": "fa29d70d10d6e85dbb55483b3c3d66d833b99884f7166846a52068fd125320c1",
+    "mc_dp.csv": "aa558b3a15eaff3e55406fb44d6b36e7034b3ad7addb27d45fbe82eb2d1048e2",
+    "mc_models.csv": "eec1c6e3ac061b5c92b7ad5b17eacbb4acefcfbed22b444984f9de7ae5d39c31",
+    "params.json": "989a6755570cd4f3e63f4bea5655255570f8398aa556a182cf90d0878278994d",
+    "point_021.json": "5af2c4253c1c83bd7fa9367d73b51de9a7c86ac944feeada161603ddebea11b9",
+    "point_022.json": "6ae8bb341432898974056ac2de30fa84fceee2629eb7337b7c2348823e99cd80",
+    "run_meta.json": "202fb59263f063e59493607fbfaf2fc3ff752d392db78fa410520a8fcc4165b1",
+    "runtime.json": "17d8ba791c5efc973bc4c6e7eadfd323738e719d027d713e81eeed367c5cf6a8",
+    "versions.json": "c05af823903212243ea501bd363dea482fc54cbf2ebfafb747edab9f916067b8"
+  }
+}

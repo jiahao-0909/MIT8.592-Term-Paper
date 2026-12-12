@@ -1,0 +1,41 @@
+{
+  "figure": "fig3_robustness",
+  "outputs": {
+    "pdf": "figures/main/fig3_robustness.pdf",
+    "svg": "figures/main/fig3_robustness.svg",
+    "png": "figures/main/fig3_robustness.png"
+  },
+  "size_mm": [
+    86.0,
+    100.0
+  ],
+  "inputs_sha256": {
+    "results/nsweep_20261128T223603Z_e4962c05/contrast.csv": "96ccbc5312d550e0d0db1ad1d450c55d28e5ea31518b968889183b0f7ad8cee1",
+    "results/nsweep_20261128T223603Z_e4962c05/crossings.csv": "8a10a0ee4e4fdc85db854482701569868e4ad6ce1e3aa38a6ca56d970920039f",
+    "results/main_curve_20261128T223603Z_1ef0c915/contrast.csv": "1c1b6d4f1429148c1b0365320f6b704fd682dfec3715a5e9ddec04d1e48f2e68",
+    "results/mc_selected_20261128T223750Z_9c479375/mc_cells.csv": "2920955b69b6539af240f8eac5deb4eb1ed40f5acd07196c88fc437e0a2c18ee",
+    "results/mc_dp_20261128T223750Z_0a50de15/mc_cells.csv": "fa29d70d10d6e85dbb55483b3c3d66d833b99884f7166846a52068fd125320c1"
+  },
+  "runs": {
+    "nsweep": "results/nsweep_20261128T223603Z_e4962c05",
+    "main_curve": "results/main_curve_20261128T223603Z_1ef0c915",
+    "mc_selected": "results/mc_selected_20261128T223750Z_9c479375",
+    "mc_dp": "results/mc_dp_20261128T223750Z_0a50de15"
+  },
+  "command": "python -m allele_memory plot --figure fig3",
+  "created_utc": "2026-11-28T22:44:59+00:00",
+  "software": {
+    "python": "3.9.25",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4",
+    "hostname": "submit00.mit.edu",
+    "src_sha256": "48198b54aecf609171e2bea9da7fa1f41d5ff586ff6ea1790c1d490c4b02e38b"
+  },
+  "content": {
+    "a": "Delta p on the sampled 8 x 31 (N, tau) grid; flat cells, no interpolation; symmetric colour scale +-1e-2 covers all values (no clipping); markers = brentq zeros of Delta p(nu)",
+    "b": "Erlang-2 fresh (sign weights 1/2, first phase) minus stationary introduction at N=100 and its two sign components (sum = total); Gillespie estimates from the stratified per-phase counts"
+  },
+  "parameters": "s_plus=0.3, s_minus=-0.2; (a) N in {20,...,300}; (b) N=100",
+  "caption_key": "fig:robust"
+}

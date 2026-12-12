@@ -1,0 +1,49 @@
+# Validation suite for the backward-equation solver (run on the login node; < 1 min).
+# Usage: python -m allele_memory validate --config configs/validation.toml
+name = "validation"
+description = "Analytic, structural, environment, symmetry, limit and error-bound checks."
+models = ["exp", "erl2"]
+
+[main]            # parameters used for structure/limit/symmetry checks
+s_plus = 0.3
+s_minus = -0.2
+
+[rates]           # stable phi and log-space p_fast against 60-digit mpmath
+phi_s = [1e-12, -1e-12, 1e-8, -1e-8, 1e-3, -1e-3, 0.3, -0.3, 2.0, -2.0, 5.0, -5.0, 0.0]
+phi_N = [2, 10, 300, 3000]
+pfast_N = [2, 10, 100, 300]
+
+[neutral]         # s_plus = s_minus = 0: u(i,a) = i/N
+N = [2, 3, 10, 100, 300]
+nu = [1e-3, 1.0, 1e3]
+
+[constant]        # s_plus = s_minus = s: u(i,a) = phi_i(s); Delta p = 0
+N = [10, 100, 300]
+nu = [1e-3, 1.0, 1e3]
+s = [0.3, -0.3, 0.05, -0.05, 1e-8, -1e-8]
+
+[n2]              # exact N = 2 phase-conditioned closed forms
+s_pairs = [[0.3, -0.2], [0.25, -0.25], [1.0, -2.0]]
+nu = [1e-3, 0.1, 1.0, 10.0, 1e3]
+
+[structure]       # vectorized sparse assembly vs loop-assembled dense matrix
+N = [2, 3, 5, 10]
+s_pairs = [[0.3, -0.2], [0.7, -1.1]]
+nu = [0.37, 25.0]
+
+[environment]     # environment read back from the assembled solver matrix (check A)
+nu = [1e-3, 0.37, 1e3]
+
+[symmetry]        # mutant<->resident, sign swap, monotonicity
+N = [10, 50]
+nu = [0.01, 1.0, 100.0]
+
+[bound]           # componentwise error bound vs 50-digit mpmath solve
+N = [6, 10]
+nu = [1e-3, 1.0, 1e3, 1e5]
+
+[limits]          # convergence orders; slow-end fit uses nu <= fit_slow_max
+N = [30, 100, 300]
+nu_slow = [1e-1, 1e-2, 1e-3, 1e-4, 1e-5, 1e-6]
+nu_fast = [1e1, 1e2, 1e3, 1e4, 1e5]
+fit_slow_max = 1e-4

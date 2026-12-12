@@ -1,0 +1,33 @@
+{
+  "figure": "diag_convergence",
+  "outputs": {
+    "pdf": "figures/diagnostics/diag_convergence.pdf",
+    "svg": "figures/diagnostics/diag_convergence.svg",
+    "png": "figures/diagnostics/diag_convergence.png"
+  },
+  "size_mm": [
+    178.0,
+    58.0
+  ],
+  "inputs_sha256": {
+    "results/validation_20261128T223111Z_27b45f4e/convergence.csv": "d71c6c852a2c1de2493279f7c301117da6ff89fcb15878ca56a6a3889667d51e"
+  },
+  "runs": {
+    "validation": "results/validation_20261128T223111Z_27b45f4e",
+    "nsweep": "results/nsweep_20261128T223603Z_e4962c05",
+    "alt_selection": "results/alt_selection_20261128T223603Z_43944a66",
+    "mc_selected": "results/mc_selected_20261128T223750Z_9c479375",
+    "mc_dp": "results/mc_dp_20261128T223750Z_0a50de15"
+  },
+  "command": "python -m allele_memory plot --figure diagnostics",
+  "created_utc": "2026-11-28T22:45:01+00:00",
+  "software": {
+    "python": "3.9.25",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4",
+    "hostname": "submit00.mit.edu",
+    "src_sha256": "48198b54aecf609171e2bea9da7fa1f41d5ff586ff6ea1790c1d490c4b02e38b"
+  },
+  "content": "validation convergence study (results/validation_*/convergence.csv)"
+}

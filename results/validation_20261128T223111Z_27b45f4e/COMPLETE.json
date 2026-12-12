@@ -1,0 +1,183 @@
+{
+  "run_id": "validation_20261128T223111Z_27b45f4e",
+  "name": "validation",
+  "config_hash": "27b45f4e",
+  "summary": {
+    "n_checks": 558,
+    "n_failed": 0,
+    "all_passed": true,
+    "failed": [],
+    "by_check": {
+      "b, d vanish at i=0, N": {
+        "n": 9,
+        "n_failed": 0,
+        "max_measured": 0.0
+      },
+      "b/d = e^s (rel)": {
+        "n": 9,
+        "n_failed": 0,
+        "max_measured": 3.289893782650734e-16
+      },
+      "phi_i(s) vs mpmath (rel)": {
+        "n": 52,
+        "n_failed": 0,
+        "max_measured": 1.6726429818985705e-14
+      },
+      "p_fast vs mpmath (rel)": {
+        "n": 4,
+        "n_failed": 0,
+        "max_measured": 2.1636355071177838e-16
+      },
+      "symmetric s: N p_fast = 1 at N=2": {
+        "n": 3,
+        "n_failed": 0,
+        "max_measured": 0.0
+      },
+      "symmetric s: N p_fast > 1 for N=3..40": {
+        "n": 3,
+        "n_failed": 0,
+        "max_measured": 0.04635611995129363
+      },
+      "symmetric s: rho_j rho_{N-j} = 1": {
+        "n": 3,
+        "n_failed": 0,
+        "max_measured": 4.440892098500626e-16
+      },
+      "neutral u=i/N": {
+        "n": 30,
+        "n_failed": 0,
+        "max_measured": 4.7488679655316446e-12
+      },
+      "constant selection u=phi_i(s)": {
+        "n": 108,
+        "n_failed": 0,
+        "max_measured": 3.70448116626676e-12
+      },
+      "constant selection Delta p = 0": {
+        "n": 54,
+        "n_failed": 0,
+        "max_measured": 2.0977664050292333e-13
+      },
+      "N=2 production rates b+d=1": {
+        "n": 9,
+        "n_failed": 0,
+        "max_measured": 2.220446049250313e-16
+      },
+      "N=2 phase-conditioned closed form": {
+        "n": 30,
+        "n_failed": 0,
+        "max_measured": 1.1213252548714081e-14
+      },
+      "N=2 stationary (B+ + B-)/2 (environment-insensitive)": {
+        "n": 30,
+        "n_failed": 0,
+        "max_measured": 1.765254609153999e-14
+      },
+      "sparse Q_T == loop-assembled dense Q_T (rel)": {
+        "n": 32,
+        "n_failed": 0,
+        "max_measured": 0.0
+      },
+      "off-diagonal entries >= 0": {
+        "n": 32,
+        "n_failed": 0,
+        "max_measured": 0.0
+      },
+      "row sums = -(absorption rates)": {
+        "n": 32,
+        "n_failed": 0,
+        "max_measured": 2.0728210245427893e-16
+      },
+      "sign pattern from matrix == env.signs": {
+        "n": 6,
+        "n_failed": 0,
+        "max_measured": 0.0
+      },
+      "per-phase mean time to leave sign (x nu)": {
+        "n": 6,
+        "n_failed": 0,
+        "max_measured": 0.0
+      },
+      "fresh episode mean=1/nu, var=1/(k nu^2), sign +1": {
+        "n": 6,
+        "n_failed": 0,
+        "max_measured": 3.3306690738754696e-16
+      },
+      "fresh episode mean=1/nu, var=1/(k nu^2), sign -1": {
+        "n": 6,
+        "n_failed": 0,
+        "max_measured": 3.3306690738754696e-16
+      },
+      "stationary phases uniform, sign occupancy 1/2": {
+        "n": 6,
+        "n_failed": 0,
+        "max_measured": 1.1102230246251565e-16
+      },
+      "C(t) at t=pi/nu matches closed form": {
+        "n": 6,
+        "n_failed": 0,
+        "max_measured": 7.589415207398531e-18
+      },
+      "C(t) at t=pi/(2nu) matches closed form": {
+        "n": 6,
+        "n_failed": 0,
+        "max_measured": 2.7755575615628914e-17
+      },
+      "C(t) at t=0.21/nu matches closed form": {
+        "n": 6,
+        "n_failed": 0,
+        "max_measured": 2.220446049250313e-16
+      },
+      "mutant<->resident relabeling": {
+        "n": 12,
+        "n_failed": 0,
+        "max_measured": 2.942091015256665e-14
+      },
+      "sign swap + half-cycle shift": {
+        "n": 12,
+        "n_failed": 0,
+        "max_measured": 5.6288307348495437e-14
+      },
+      "u nondecreasing in i": {
+        "n": 12,
+        "n_failed": 0,
+        "max_measured": 0.0
+      },
+      "float error <= componentwise bound (mpmath 50 digits)": {
+        "n": 16,
+        "n_failed": 0,
+        "max_measured": 1.2853718089900212e-11
+      },
+      "slow limit convergence slope (p_stat and phase-conditioned)": {
+        "n": 6,
+        "n_failed": 0,
+        "max_measured": 0.9999986044730619
+      },
+      "fast limit convergence slope (p_stat and phase-conditioned)": {
+        "n": 6,
+        "n_failed": 0,
+        "max_measured": 1.0014692400702538
+      },
+      "Delta p slow-end order": {
+        "n": 3,
+        "n_failed": 0,
+        "max_measured": 1.9988661775824283
+      },
+      "Delta p fast-end order": {
+        "n": 3,
+        "n_failed": 0,
+        "max_measured": 1.0019552335551147
+      }
+    }
+  },
+  "files": {
+    "config.toml": "b4b691eef795902de63e2aeb67ee7c37136fc82bb8915323a57a1601aad1fe97",
+    "convergence.csv": "d71c6c852a2c1de2493279f7c301117da6ff89fcb15878ca56a6a3889667d51e",
+    "params.json": "bc83b224b5114a0e11455449dd94f4f0f0b59ecd8953b2db68d53afa3e07d4e3",
+    "run_meta.json": "34db456aebc305c1e8e1dd5470607fc3a52e99359266d29313fadc4100ced46f",
+    "runtime.json": "e87292945a8036d0e71796cb9f8550fcdd64ecc1a2d1e3cac8f7c6403e66e0bc",
+    "validation.json": "046b9bb3941caad89d60ef4e2686d43f56d33f675b6af47bc717131faf324a9b",
+    "validation_table.csv": "38aad331171c5c075e2eb418cf09cf8b6d2ba726f92f74a032ff678e72ebf95a",
+    "versions.json": "0f88b5faeae16d3a3273e1227a4395afa8e3296d9468b13dc6bab5afe84d76e7"
+  }
+}

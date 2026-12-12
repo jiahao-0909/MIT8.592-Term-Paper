@@ -1,0 +1,36 @@
+{
+  "run_id": "demo_sweep_20261128T224855Z_eb818866",
+  "name": "demo_sweep",
+  "config_hash": "eb818866",
+  "summary": {
+    "n_solves": 6,
+    "all_range_ok": true,
+    "max_residual_inf": 3.552713678800501e-15,
+    "max_p_stat_bound": 2.0554406881874818e-13,
+    "max_u_bound_grid": 1.1258732351922095e-12,
+    "n_crossings": 0,
+    "dp_min": -0.005457984921923398,
+    "dp_min_at": {
+      "N": 20,
+      "nu": 0.1
+    },
+    "dp_max": -0.0007866945243680534,
+    "dp_max_at": {
+      "N": 20,
+      "nu": 0.01
+    },
+    "n_unresolved_grid": 0
+  },
+  "files": {
+    "config.toml": "d9c2ca9971fe24b6d6da16f843c6e06e24af23816c50e56376d22b2034a7874e",
+    "contrast.csv": "b3c8c3c88aa11e42dcfdac2c37bfb3404643f9875f3e6dbccdaec3b3c5e74ac4",
+    "crossings.csv": "909ca7b59afdf809e12d29acdc04f12e9e7636da858ce19ba2dca9b5abc4410c",
+    "full_u_N20.npz": "375108c108251a80bf6a89578fc51d2df84e364f4b56adb23ad0b13e1ccddce3",
+    "limits.csv": "370f69d0c04197552a13f7c6f52b7953727d6f7674b24c48fc594332e39a7a55",
+    "params.json": "44ae641902dc1baf32ab1d3aff9b4a3d6f73284cc2668967efa7163c03d2b740",
+    "points.csv": "a9aa4b0fbaf5131b93c4e069c6f8a7c08681258c5b1b65fda6ec02867a9df3da",
+    "run_meta.json": "9ea70779d19782cffbd9bb83111bf3604818fb7682cebe33319eb43bbf253c39",
+    "runtime.json": "47eaa5c6f1a2873b6bf8f0b306e04c9a38166715bbabaf4d3c9c5393439e8cd1",
+    "versions.json": "35d7e78426ae72a80e16b5e89fc6a522f4a6056d9ac7d0f6e2eb20ea31fa7eff"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "run_id": "mc_followup_20261128T223925Z_e44e9db0",
+  "name": "mc_followup",
+  "config_hash": "e44e9db0",
+  "summary": {
+    "n_points": 1,
+    "n_cells": 6,
+    "chi2_cells": 6,
+    "chi2": 1.8489112126078209,
+    "chi2_pvalue": 0.93305640176788,
+    "max_abs_z_cell": 0.8083644255450965,
+    "flagged_cells_abs_z_gt_3.5": [],
+    "min_binom_p": 0.45222376190192126,
+    "total_censored": 0,
+    "incomplete_points": [],
+    "wall_seconds": 4.288984783925116,
+    "dp_checks": [
+      [
+        31,
+        0.01,
+        -0.0030474999999999947,
+        -0.0034372386733008548,
+        0.5915197999553904,
+        -4.629154375979028
+      ]
+    ]
+  },
+  "files": {
+    "config.toml": "09048b2610f7d957dc9552f5f112c940fb9d045ebf1f89006b018d513928fc17",
+    "mc_cells.csv": "f2597b6173e8f17bf655b415b5d25820ba2c8e2e55b1f54644c5666c7a250e0a",
+    "mc_dp.csv": "065f84a088b018ea12657b2b02d3d79830f83dc426431b8ad2054ef6e0ed52d4",
+    "mc_models.csv": "63bd4afe7906d5b3ce80b8b8947a054b7e25fc0f236d83e8f4daf2c833850ad1",
+    "params.json": "a2a73e80292a0ff24324076b3c2a4955845234079bb485f19bcabecc4611385c",
+    "point_031.json": "58144ae84dd3dc949bbec0082c492c8f90937d11f787967c29e21c7eaa5fe7a6",
+    "run_meta.json": "4ca0c7def809bda59e76d30fbc7ba2951d124ee069aa9e93f770e7a96335a924",
+    "runtime.json": "addd3586ded520000e397a8cc7cd9a50c4d1d8e33dee369398316a433fd5c73f",
+    "versions.json": "f56cc393d4d3508dcb9e99b6217dc8fc6e217536da2ba56d87bca533f071b9f4"
+  }
+}

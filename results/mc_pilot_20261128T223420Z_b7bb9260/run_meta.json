@@ -1,0 +1,9 @@
+{
+  "run_id": "mc_pilot_20261128T223420Z_b7bb9260",
+  "name": "mc_pilot",
+  "config_hash": "b7bb9260",
+  "started_utc": "2026-11-28T22:34:20+00:00",
+  "force_new": false,
+  "reason": null,
+  "config_path": "configs/mc_pilot.toml"
+}

@@ -1,0 +1,9 @@
+{
+  "run_id": "main_curve_20261128T225853Z_1ef0c915",
+  "name": "main_curve",
+  "config_hash": "1ef0c915",
+  "started_utc": "2026-11-28T22:58:53+00:00",
+  "force_new": true,
+  "reason": "reproducibility check: rerun with the final code tree (after plotting/CLI-only edits); compare contrast.csv byte-for-byte with main_curve_20261128T223603Z_1ef0c915",
+  "config_path": "configs/main_curve.toml"
+}

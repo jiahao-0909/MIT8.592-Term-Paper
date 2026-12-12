@@ -1,0 +1,24 @@
+{
+  "python": "3.9.25",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.4",
+  "platform": "Linux-5.14.0-741.27.1.el9_9.x86_64-x86_64-with-glibc2.34",
+  "hostname": "submit00.mit.edu",
+  "src_sha256": "e21ff8b3eeb350793933bfd70728284192ca11ff42298b2e94f0f349e00c2a8c",
+  "argv": [
+    "/work/submit/jiahaohu/bio/src/allele_memory/__main__.py",
+    "validate",
+    "--config",
+    "configs/validation.toml",
+    "--force-new",
+    "--reason",
+    "solver bound now includes safety factor 2 (BOUND_SAFETY) after run validation_20261128T223011Z_27b45f4e showed a 5e-13-relative undershoot at a 1e-40 component"
+  ],
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "slurm": null
+}

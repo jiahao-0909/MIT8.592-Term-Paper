@@ -1,0 +1,37 @@
+{
+  "name": "mc_dp",
+  "description": "Two Delta-p-resolving points on the N=100 main curve (minimum and maximum of Delta p).",
+  "root_seed": 20261128202,
+  "chunk": 200000,
+  "max_events": 10000000,
+  "points": [
+    {
+      "id": 21,
+      "role": "dp_resolving_min",
+      "mode": "rates",
+      "N": 100,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 0.039810717055349734,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 100000
+    },
+    {
+      "id": 22,
+      "role": "dp_resolving_max",
+      "mode": "rates",
+      "N": 100,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 0.7943282347242815,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 1752648
+    }
+  ]
+}

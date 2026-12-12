@@ -1,0 +1,18 @@
+# Population-size robustness sweep (Fig. 3a): 8 N x 31 nu x 2 models = 496 solves.
+name = "nsweep"
+description = "N in {20,...,300}, s+=0.3, s-=-0.2, 31 log-spaced nu in [1e-3,1e3]."
+
+[model]
+N = [20, 30, 50, 75, 100, 150, 200, 300]
+s_plus = 0.3
+s_minus = -0.2
+models = ["exp", "erl2"]
+
+[nu]
+log10_min = -3.0
+log10_max = 3.0
+num = 31                                  # 5 points per decade
+
+[output]
+save_full_u = false
+find_crossings = true

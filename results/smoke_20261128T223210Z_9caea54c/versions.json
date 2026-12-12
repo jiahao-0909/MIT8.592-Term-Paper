@@ -1,0 +1,24 @@
+{
+  "python": "3.9.25",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.4",
+  "platform": "Linux-5.14.0-741.27.1.el9_9.x86_64-x86_64-with-glibc2.34",
+  "hostname": "submit00.mit.edu",
+  "src_sha256": "0d77bd43e116bf66c8e6d11f109611dd3a57b6ef280ee90c2fb0dcc5d0d69a44",
+  "argv": [
+    "/work/submit/jiahaohu/bio/src/allele_memory/__main__.py",
+    "sweep",
+    "--config",
+    "configs/smoke.toml",
+    "--force-new",
+    "--reason",
+    "rerun after CSV formatting fix (runio._fmt)"
+  ],
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "slurm": null
+}

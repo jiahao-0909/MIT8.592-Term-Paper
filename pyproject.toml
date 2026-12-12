@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "allele_memory"
+version = "0.1.0"
+description = "Fixation of a new allele in a Moran population with exponential vs Erlang environmental residence times (MIT 8.592 term project)"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "matplotlib", "tomli"]
+
+[project.optional-dependencies]
+test = ["pytest", "mpmath"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

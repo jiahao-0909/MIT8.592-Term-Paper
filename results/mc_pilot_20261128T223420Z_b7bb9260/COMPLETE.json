@@ -1,0 +1,66 @@
+{
+  "run_id": "mc_pilot_20261128T223420Z_b7bb9260",
+  "name": "mc_pilot",
+  "config_hash": "b7bb9260",
+  "summary": {
+    "n_points": 4,
+    "n_cells": 24,
+    "chi2_cells": 24,
+    "chi2": 24.53433319345828,
+    "chi2_pvalue": 0.4314066617821129,
+    "max_abs_z_cell": 2.3255267718521457,
+    "flagged_cells_abs_z_gt_3.5": [],
+    "min_binom_p": 0.021780344406515446,
+    "total_censored": 0,
+    "incomplete_points": [],
+    "wall_seconds": 4.250281962000372,
+    "dp_checks": [
+      [
+        1,
+        0.1,
+        0.010499999999999995,
+        -0.006570298547291964,
+        1.9530388534591125,
+        1.2047675271907428
+      ],
+      [
+        2,
+        0.1,
+        -0.007500000000000007,
+        -0.005965086406719708,
+        -0.19502322193988006,
+        -0.9493461731035298
+      ],
+      [
+        3,
+        10.0,
+        0.003500000000000017,
+        0.00021734433481969406,
+        0.41241852866832995,
+        0.42500100016297143
+      ],
+      [
+        4,
+        0.1,
+        -0.002500000000000016,
+        -0.006570298547291964,
+        0.46568905552624107,
+        -0.2837229380589721
+      ]
+    ]
+  },
+  "files": {
+    "config.toml": "e29d8a975a773232fc1e7502a89cb6fc60aeeadc139d99357000f6735acb6ea5",
+    "mc_cells.csv": "183325df851a608118489db53043436389e11fece27edcd5a3cc3f7edde1aca0",
+    "mc_dp.csv": "ef8ea27a0919b6f061157b4b1b30984010a83dc851b10eca03049ba54814fd16",
+    "mc_models.csv": "5b8cdd9e98c2f40046f72e82d8d714343ac42aa298a3ca3b41742e6734a197a4",
+    "params.json": "f5ccd03f6d94c604975415ff98947348439922868432f16c80dc7c78adc1778f",
+    "point_001.json": "7f4a3323561e17217945a7e9fb5dc28afcc51540498119df2f63c7ce553e4faa",
+    "point_002.json": "218ac2b10ed85ecea0a89e95d29be020501474b5affd142ddd06b17210e1c9c2",
+    "point_003.json": "adee291008bef59f44f7bf48f45468b0b8a474f69e3f87053ea2ada3498a9811",
+    "point_004.json": "a865054cb52379cc0b7a980c3afa8aa0a6892ce276176386c7c3445e1c3681a3",
+    "run_meta.json": "cf9c50147396b6c054bf92d36dc37234aa795b9e26147f9e7a762b69c3c3b133",
+    "runtime.json": "e61d63c69b7f6b9e27cb0ff0106e6672f3543849d8d8b725da09fde6a163b41a",
+    "versions.json": "55b9629a1b5e837d378849265290b8d8303cc824181921395fbfd3ac4b414b28"
+  }
+}

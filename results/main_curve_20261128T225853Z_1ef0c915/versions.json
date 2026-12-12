@@ -1,0 +1,31 @@
+{
+  "python": "3.9.25",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.4",
+  "platform": "Linux-5.14.0-741.24.1.el9_9.x86_64-x86_64-with-glibc2.34",
+  "hostname": "submit21.mit.edu",
+  "src_sha256": "8c2f13af41c26337e89bb8c64ead95356d092fd222461336ace10f6dcaab4c4a",
+  "argv": [
+    "/work/submit/jiahaohu/bio/src/allele_memory/__main__.py",
+    "sweep",
+    "--config",
+    "configs/main_curve.toml",
+    "--force-new",
+    "--reason",
+    "reproducibility check: rerun with the final code tree (after plotting/CLI-only edits); compare contrast.csv byte-for-byte with main_curve_20261128T223603Z_1ef0c915"
+  ],
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "slurm": {
+    "SLURM_JOB_PARTITION": "submit",
+    "SLURM_CPUS_PER_TASK": "1",
+    "SLURM_MEM_PER_NODE": "2048",
+    "SLURM_JOB_ID": "7590268",
+    "SLURM_JOB_NAME": "repro_check",
+    "SLURM_JOB_NODELIST": "submit21-2"
+  }
+}

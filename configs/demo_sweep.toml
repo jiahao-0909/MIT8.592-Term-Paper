@@ -1,0 +1,20 @@
+# Tiny walkthrough sweep for learning the workflow (login node, < 1 s).
+# Copy this file, change the numbers, and run:
+#   python -m allele_memory sweep --config configs/demo_sweep.toml
+# Units: N = number of individuals; s_plus / s_minus = log relative fitness of the mutant
+# (mutant fitness = exp(s)); nu = switching parameter in 1/generations, mean episode tau = 1/nu.
+name = "demo_sweep"
+description = "Walkthrough example: N=20, three nu values."
+
+[model]
+N = [20]
+s_plus = 0.3
+s_minus = -0.2
+models = ["exp", "erl2"]
+
+[nu]
+values = [0.01, 0.1, 1.0]
+
+[output]
+save_full_u = true
+find_crossings = true

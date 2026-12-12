@@ -1,0 +1,22 @@
+# Main reference curve (Fig. 2). Production: run through Slurm (see jobs/run_config.sbatch).
+# nu range extended from the planned [1e-3, 1e3] to [1e-4, 1e3] because the validated slow-end
+# deviation from p_slow at nu = 1e-3 is 1.8% for N = 100 (> 1% pre-declared rule);
+# at nu = 1e-4 it is 0.19% (results/validation_20261128T223111Z_27b45f4e/convergence.csv).
+name = "main_curve"
+description = "N=100, s+=0.3, s-=-0.2; 71 log-spaced nu in [1e-4,1e3] plus limit-extension points."
+
+[model]
+N = [100]
+s_plus = 0.3
+s_minus = -0.2
+models = ["exp", "erl2"]
+
+[nu]
+log10_min = -4.0
+log10_max = 3.0
+num = 71                                  # 10 points per decade
+extra = [1e-6, 1e-5, 1e4, 1e5]            # limit checks only; not part of the plotted grid
+
+[output]
+save_full_u = true
+find_crossings = true

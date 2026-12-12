@@ -1,0 +1,9 @@
+{
+  "run_id": "validation_20261128T223111Z_27b45f4e",
+  "name": "validation",
+  "config_hash": "27b45f4e",
+  "started_utc": "2026-11-28T22:31:11+00:00",
+  "force_new": true,
+  "reason": "solver bound now includes safety factor 2 (BOUND_SAFETY) after run validation_20261128T223011Z_27b45f4e showed a 5e-13-relative undershoot at a 1e-40 component",
+  "config_path": "configs/validation.toml"
+}

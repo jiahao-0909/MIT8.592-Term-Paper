@@ -1,0 +1,24 @@
+{
+  "name": "smoke",
+  "description": "Single smoke point N=30, s+=0.3, s-=-0.2, nu=0.1 for both residence-time models.",
+  "model": {
+    "N": [
+      30
+    ],
+    "s_plus": 0.3,
+    "s_minus": -0.2,
+    "models": [
+      "exp",
+      "erl2"
+    ]
+  },
+  "nu": {
+    "values": [
+      0.1
+    ]
+  },
+  "output": {
+    "save_full_u": true,
+    "find_crossings": false
+  }
+}

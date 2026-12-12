@@ -1,0 +1,26 @@
+{
+  "name": "alt_selection",
+  "description": "Symmetric s+=0.25, s-=-0.25 at N in {30,100,300}; 61 nu in [1e-3,1e3].",
+  "model": {
+    "N": [
+      30,
+      100,
+      300
+    ],
+    "s_plus": 0.25,
+    "s_minus": -0.25,
+    "models": [
+      "exp",
+      "erl2"
+    ]
+  },
+  "nu": {
+    "log10_min": -3.0,
+    "log10_max": 3.0,
+    "num": 61
+  },
+  "output": {
+    "save_full_u": false,
+    "find_crossings": true
+  }
+}

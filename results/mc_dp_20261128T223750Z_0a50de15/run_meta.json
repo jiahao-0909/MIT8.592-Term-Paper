@@ -1,0 +1,9 @@
+{
+  "run_id": "mc_dp_20261128T223750Z_0a50de15",
+  "name": "mc_dp",
+  "config_hash": "0a50de15",
+  "started_utc": "2026-11-28T22:37:50+00:00",
+  "force_new": false,
+  "reason": null,
+  "config_path": "configs/mc_dp.toml"
+}

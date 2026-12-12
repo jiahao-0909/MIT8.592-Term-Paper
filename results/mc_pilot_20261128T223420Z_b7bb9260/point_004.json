@@ -1,0 +1,233 @@
+{
+  "point": {
+    "id": 4,
+    "role": "pilot",
+    "mode": "attempts",
+    "N": 30,
+    "s_plus": 0.3,
+    "s_minus": -0.2,
+    "nu": 0.1,
+    "models": [
+      "exp",
+      "erl2"
+    ],
+    "n_per_model": 2000
+  },
+  "models": {
+    "exp": {
+      "n": 2000,
+      "fixed": 178,
+      "censored": 0,
+      "p_stat_hat": 0.08900000000000001,
+      "p_stat_solver": 0.08910306509530456,
+      "se0": 0.006276740336516339,
+      "se_hat": 0.006268133693532709,
+      "z_stat": -0.016420162342060115,
+      "wilson_lo": 0.07729578599356494,
+      "wilson_hi": 0.10228002687162495,
+      "p_fresh_hat": 0.08900000000000001,
+      "p_fresh_solver": 0.08910306509530456,
+      "z_fresh": -0.016420162342060115,
+      "seconds": 0.2037217729994154,
+      "trajectories_per_second": 9817.310985241324,
+      "mean_events_per_trajectory": 129.8755,
+      "phases": [
+        {
+          "phase": 0,
+          "label": "+",
+          "n": 1000,
+          "fixed": 139,
+          "extinct": 861,
+          "censored": 0,
+          "events_total": 168828,
+          "events_max": 1911,
+          "u_solver": 0.1377730803184784,
+          "phat": 0.139,
+          "z": 0.11257012803667485,
+          "binom_p": 0.8905832984663216,
+          "wilson_lo": 0.11893638905078911,
+          "wilson_hi": 0.16182653057578172,
+          "in_chi2": true,
+          "mean_time_fixed": 20.00437868625682,
+          "mean_time_extinct": 3.274790863255318,
+          "seed": {
+            "entropy": 900001,
+            "spawn_key": [
+              4,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "phase": 1,
+          "label": "-",
+          "n": 1000,
+          "fixed": 39,
+          "extinct": 961,
+          "censored": 0,
+          "events_total": 90923,
+          "events_max": 3765,
+          "u_solver": 0.04043304987213073,
+          "phat": 0.039,
+          "z": -0.2300675741544141,
+          "binom_p": 0.9359107795715543,
+          "wilson_lo": 0.028658960904180485,
+          "wilson_hi": 0.052869310419501346,
+          "in_chi2": true,
+          "mean_time_fixed": 25.70084681856303,
+          "mean_time_extinct": 2.100775614223715,
+          "seed": {
+            "entropy": 900001,
+            "spawn_key": [
+              4,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "erl2": {
+      "n": 2000,
+      "fixed": 173,
+      "censored": 0,
+      "p_stat_hat": 0.0865,
+      "p_stat_solver": 0.0825327665480126,
+      "se0": 0.006082494946122718,
+      "se_hat": 0.006192858790574834,
+      "z_stat": 0.6522378542239977,
+      "wilson_lo": 0.07495944584682306,
+      "wilson_hi": 0.0996259522547731,
+      "p_fresh_hat": 0.1,
+      "p_fresh_solver": 0.08809917473908954,
+      "z_fresh": 1.355171676971562,
+      "seconds": 0.27807891700103937,
+      "trajectories_per_second": 7192.202924152371,
+      "mean_events_per_trajectory": 134.416,
+      "phases": [
+        {
+          "phase": 0,
+          "label": "+1",
+          "n": 500,
+          "fixed": 82,
+          "extinct": 418,
+          "censored": 0,
+          "events_total": 92987,
+          "events_max": 2600,
+          "u_solver": 0.14482638071879417,
+          "phat": 0.164,
+          "z": 1.218254755703526,
+          "binom_p": 0.22711622731558062,
+          "wilson_lo": 0.13412892031587176,
+          "wilson_hi": 0.1989946364742914,
+          "in_chi2": true,
+          "mean_time_fixed": 19.723523294372445,
+          "mean_time_extinct": 3.50923259793024,
+          "seed": {
+            "entropy": 900001,
+            "spawn_key": [
+              4,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "phase": 1,
+          "label": "+2",
+          "n": 500,
+          "fixed": 43,
+          "extinct": 457,
+          "censored": 0,
+          "events_total": 78940,
+          "events_max": 1796,
+          "u_solver": 0.0902061926040402,
+          "phat": 0.086,
+          "z": -0.3283102887208846,
+          "binom_p": 0.8148379392454981,
+          "wilson_lo": 0.06447314240360771,
+          "wilson_hi": 0.11383981149855754,
+          "in_chi2": true,
+          "mean_time_fixed": 21.023880405526562,
+          "mean_time_extinct": 3.7225433093505305,
+          "seed": {
+            "entropy": 900001,
+            "spawn_key": [
+              4,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "phase": 2,
+          "label": "-1",
+          "n": 500,
+          "fixed": 18,
+          "extinct": 482,
+          "censored": 0,
+          "events_total": 40411,
+          "events_max": 1369,
+          "u_solver": 0.03137196875938493,
+          "phat": 0.036,
+          "z": 0.5936519253390824,
+          "binom_p": 0.5202348800705414,
+          "wilson_lo": 0.02289106098029272,
+          "wilson_hi": 0.056184326968027755,
+          "in_chi2": true,
+          "mean_time_fixed": 23.29307218601088,
+          "mean_time_extinct": 1.890045982955512,
+          "seed": {
+            "entropy": 900001,
+            "spawn_key": [
+              4,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "phase": 3,
+          "label": "-2",
+          "n": 500,
+          "fixed": 30,
+          "extinct": 470,
+          "censored": 0,
+          "events_total": 56494,
+          "events_max": 2010,
+          "u_solver": 0.06372652410983108,
+          "phat": 0.06,
+          "z": -0.3411359285872808,
+          "binom_p": 0.8544589570409453,
+          "wilson_lo": 0.0423483564809462,
+          "wilson_hi": 0.08436106312521979,
+          "in_chi2": true,
+          "mean_time_fixed": 23.990063985037068,
+          "mean_time_extinct": 2.4289617420382794,
+          "seed": {
+            "entropy": 900001,
+            "spawn_key": [
+              4,
+              2,
+              3
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "complete": true,
+  "dp": {
+    "dp_hat": -0.002500000000000016,
+    "dp_solver": -0.006570298547291964,
+    "se0": 0.008740378368335073,
+    "se_hat": 0.008811413053534603,
+    "z_dp": 0.46568905552624107,
+    "dp_hat_over_se": -0.2837229380589721,
+    "ci95": [
+      -0.01977005223783394,
+      0.014770052237833908
+    ]
+  }
+}

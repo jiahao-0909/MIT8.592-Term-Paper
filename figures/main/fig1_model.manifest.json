@@ -1,0 +1,29 @@
+{
+  "figure": "fig1_model",
+  "outputs": {
+    "pdf": "figures/main/fig1_model.pdf",
+    "svg": "figures/main/fig1_model.svg",
+    "png": "figures/main/fig1_model.png"
+  },
+  "size_mm": [
+    86.0,
+    77.0
+  ],
+  "inputs_sha256": {},
+  "runs": {},
+  "command": "python -m allele_memory plot --figure fig1",
+  "created_utc": "2026-11-28T22:44:33+00:00",
+  "software": {
+    "python": "3.9.25",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4",
+    "hostname": "submit00.mit.edu",
+    "src_sha256": "3900ba2ce98cb50ba8adf5131d73aae25840a9a32d34e13bfa9146e782b834d9"
+  },
+  "content": {
+    "a": "schematic (no data)",
+    "b": "analytic densities exp(-z) and 4 z exp(-2z)"
+  },
+  "caption_key": "fig:model"
+}

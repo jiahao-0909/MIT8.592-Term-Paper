@@ -1,0 +1,4590 @@
+[
+  {
+    "check": "b, d vanish at i=0, N",
+    "case": "N=2 s=0.3",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "b/d = e^s (rel)",
+    "case": "N=2 s=0.3",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "b, d vanish at i=0, N",
+    "case": "N=2 s=-0.2",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "b/d = e^s (rel)",
+    "case": "N=2 s=-0.2",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "b, d vanish at i=0, N",
+    "case": "N=2 s=0",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "b/d = e^s (rel)",
+    "case": "N=2 s=0",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "b, d vanish at i=0, N",
+    "case": "N=7 s=0.3",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "b/d = e^s (rel)",
+    "case": "N=7 s=0.3",
+    "measured": 1.644946891325367e-16,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "b, d vanish at i=0, N",
+    "case": "N=7 s=-0.2",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "b/d = e^s (rel)",
+    "case": "N=7 s=-0.2",
+    "measured": 1.3560294644500924e-16,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "b, d vanish at i=0, N",
+    "case": "N=7 s=0",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "b/d = e^s (rel)",
+    "case": "N=7 s=0",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "b, d vanish at i=0, N",
+    "case": "N=100 s=0.3",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "b/d = e^s (rel)",
+    "case": "N=100 s=0.3",
+    "measured": 3.289893782650734e-16,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "b, d vanish at i=0, N",
+    "case": "N=100 s=-0.2",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "b/d = e^s (rel)",
+    "case": "N=100 s=-0.2",
+    "measured": 2.7120589289001848e-16,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "b, d vanish at i=0, N",
+    "case": "N=100 s=0",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "b/d = e^s (rel)",
+    "case": "N=100 s=0",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=1e-12 N=2",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=1e-12 N=10",
+    "measured": 2.220446049244762e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=1e-12 N=300",
+    "measured": 2.2278722902165917e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=1e-12 N=3000",
+    "measured": 1.626303256289615e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-1e-12 N=2",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-1e-12 N=10",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-1e-12 N=300",
+    "measured": 2.227872290218819e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-1e-12 N=3000",
+    "measured": 1.6263032611668984e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=1e-08 N=2",
+    "measured": 2.220446038148083e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=1e-08 N=10",
+    "measured": 1.3877787183314025e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=1e-08 N=300",
+    "measured": 2.220444383917025e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=1e-08 N=3000",
+    "measured": 1.626278880686108e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-1e-08 N=2",
+    "measured": 1.1102230301762716e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-1e-08 N=10",
+    "measured": 1.1102230523807327e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-1e-08 N=300",
+    "measured": 1.3010445520432446e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-1e-08 N=3000",
+    "measured": 1.6263276372578085e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0.001 N=2",
+    "measured": 2.2193363811522093e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0.001 N=10",
+    "measured": 1.3822442820616622e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0.001 N=300",
+    "measured": 1.1245838973870526e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0.001 N=3000",
+    "measured": 1.357947265910242e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-0.001 N=2",
+    "measured": 3.332335241357301e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-0.001 N=10",
+    "measured": 1.3933465863229745e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-0.001 N=300",
+    "measured": 1.5165122080291127e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-0.001 N=3000",
+    "measured": 1.2919934320064757e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0.3 N=2",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0.3 N=10",
+    "measured": 1.357947265910242e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0.3 N=300",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0.3 N=3000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-0.3 N=2",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-0.3 N=10",
+    "measured": 1.8926565937650957e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-0.3 N=300",
+    "measured": 6.25956327695605e-15,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-0.3 N=3000",
+    "measured": 1.6726429818985705e-14,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=2 N=2",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=2 N=10",
+    "measured": 1.1309368533487126e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=2 N=300",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=2 N=3000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-2 N=2",
+    "measured": 1.164215404488113e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-2 N=10",
+    "measured": 2.050875079827554e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-2 N=300",
+    "measured": 2.033214959262801e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-2 N=3000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=5 N=2",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=5 N=10",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=5 N=300",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=5 N=3000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-5 N=2",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-5 N=10",
+    "measured": 1.1633018894833033e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-5 N=300",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=-5 N=3000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0 N=2",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0 N=10",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0 N=300",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "phi_i(s) vs mpmath (rel)",
+    "case": "s=0 N=3000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "p_fast vs mpmath (rel)",
+    "case": "N=2",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "p_fast vs mpmath (rel)",
+    "case": "N=10",
+    "measured": 2.1636355071177838e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "p_fast vs mpmath (rel)",
+    "case": "N=100",
+    "measured": 2.031620921372756e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "p_fast vs mpmath (rel)",
+    "case": "N=300",
+    "measured": 1.8509705583457725e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "symmetric s: N p_fast = 1 at N=2",
+    "case": "s=0.05",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "symmetric s: N p_fast > 1 for N=3..40",
+    "case": "s=0.05",
+    "measured": 0.00013882140264787068,
+    "tolerance": "> 0",
+    "passed": true,
+    "min_N_pfast": 1.0001388214026479,
+    "N100_pfast": 1.0203652507237364
+  },
+  {
+    "check": "symmetric s: rho_j rho_{N-j} = 1",
+    "case": "s=0.05 N=50",
+    "measured": 4.440892098500626e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "symmetric s: N p_fast = 1 at N=2",
+    "case": "s=0.25",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "symmetric s: N p_fast > 1 for N=3..40",
+    "case": "s=0.25",
+    "measured": 0.003430476704752161,
+    "tolerance": "> 0",
+    "passed": true,
+    "min_N_pfast": 1.0034304767047522,
+    "N100_pfast": 1.6038040459310468
+  },
+  {
+    "check": "symmetric s: rho_j rho_{N-j} = 1",
+    "case": "s=0.25 N=50",
+    "measured": 4.440892098500626e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "symmetric s: N p_fast = 1 at N=2",
+    "case": "s=1",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "symmetric s: N p_fast > 1 for N=3..40",
+    "case": "s=1",
+    "measured": 0.04635611995129363,
+    "tolerance": "> 0",
+    "passed": true,
+    "min_N_pfast": 1.0463561199512936,
+    "N100_pfast": 16.665309571813445
+  },
+  {
+    "check": "symmetric s: rho_j rho_{N-j} = 1",
+    "case": "s=1 N=50",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=2 nu=0.001",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 7.334466589182574e-15,
+    "err_over_allowed": 0.014272868297264475
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=2 nu=1",
+    "measured": 0.0,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.4210854715202004e-14,
+    "err_over_allowed": 0.0
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=2 nu=1000",
+    "measured": 1.4432899320127035e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 7.112532784959013e-12,
+    "err_over_allowed": 0.0020290940875318806
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=3 nu=0.001",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6078959926663057e-14,
+    "err_over_allowed": 0.01349849049231753
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=3 nu=1",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.763221750178169e-14,
+    "err_over_allowed": 0.007867132867132863
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=3 nu=1000",
+    "measured": 2.3092638912203256e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.206666866128153e-11,
+    "err_over_allowed": 0.00196198735671674
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=10 nu=0.001",
+    "measured": 4.440892098500626e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.839230270266945e-13,
+    "err_over_allowed": 0.002759151434095491
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=10 nu=1",
+    "measured": 4.440892098500626e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.34011292328109e-13,
+    "err_over_allowed": 0.003989697381383857
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=10 nu=1000",
+    "measured": 2.9753977059954195e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.87504171070864e-11,
+    "err_over_allowed": 0.0006391511967525627
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=100 nu=0.001",
+    "measured": 6.050715484207103e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.839020518821589e-11,
+    "err_over_allowed": 0.0034217014585409145
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=100 nu=1",
+    "measured": 9.880984919163893e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.8923325177118447e-11,
+    "err_over_allowed": 0.0005526618912353343
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=100 nu=1000",
+    "measured": 4.197753256107717e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 5.457512789297723e-10,
+    "err_over_allowed": 0.0009440641830887916
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=300 nu=0.001",
+    "measured": 4.3876013933186186e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6573272191454685e-10,
+    "err_over_allowed": 0.0026870562596747567
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=300 nu=1",
+    "measured": 1.0769163338864018e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6734365558575483e-10,
+    "err_over_allowed": 0.00018924421535357827
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "exp N=300 nu=1000",
+    "measured": 5.551115123125783e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.7525929433212254e-09,
+    "err_over_allowed": 0.0005258481574893132
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=2 nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 7.119638212316204e-15,
+    "err_over_allowed": 0.0
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=2 nu=1",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.1883349833073082e-14,
+    "err_over_allowed": 0.004972460220318238
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=2 nu=1000",
+    "measured": 1.715294573045867e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.4217960142558627e-11,
+    "err_over_allowed": 0.0012063903551239234
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=3 nu=0.001",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6090304199569386e-14,
+    "err_over_allowed": 0.00843108963605062
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=3 nu=1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.014073024589178e-14,
+    "err_over_allowed": 0.0017234775947912668
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=3 nu=1000",
+    "measured": 3.597122599785507e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.413564412441702e-11,
+    "err_over_allowed": 0.001490341150536121
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=10 nu=0.001",
+    "measured": 9.992007221626409e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.8597088176042357e-13,
+    "err_over_allowed": 0.00577025110483112
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=10 nu=1",
+    "measured": 5.551115123125783e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.825988615503799e-13,
+    "err_over_allowed": 0.0025045903813263664
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=10 nu=1000",
+    "measured": 1.4210854715202004e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 9.841107557673814e-11,
+    "err_over_allowed": 0.0014440238830467581
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=100 nu=0.001",
+    "measured": 4.829470157119431e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.8467906591754084e-11,
+    "err_over_allowed": 0.0029008008129282094
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=100 nu=1",
+    "measured": 3.1086244689504383e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.9522025996724954e-11,
+    "err_over_allowed": 0.00016718437337759543
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=100 nu=1000",
+    "measured": 6.787903572558207e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.0718898061944428e-09,
+    "err_over_allowed": 0.0007690733471191946
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=300 nu=0.001",
+    "measured": 3.397282455352979e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.661815283602458e-10,
+    "err_over_allowed": 0.002115314222182679
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=300 nu=1",
+    "measured": 4.0967229608668276e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6941518097570922e-10,
+    "err_over_allowed": 0.00032760793649061655
+  },
+  {
+    "check": "neutral u=i/N",
+    "case": "erl2 N=300 nu=1000",
+    "measured": 4.7488679655316446e-12,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.3572280660809563e-09,
+    "err_over_allowed": 0.0014955664991808098
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=0.3 nu=0.001",
+    "measured": 1.4432899320127035e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.569305459799603e-13,
+    "err_over_allowed": 0.006106080863449135
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=0.3 nu=0.001",
+    "measured": 9.992007221626409e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.562782229037089e-13,
+    "err_over_allowed": 0.013514888165084803
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=0.3 nu=0.001",
+    "measured": 5.551115123125783e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 2.282160617021014e-13
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=0.3 nu=1",
+    "measured": 8.881784197001252e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.23267529393995e-13,
+    "err_over_allowed": 0.003190142936100465
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=0.3 nu=1",
+    "measured": 8.881784197001252e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.93814162604109e-13,
+    "err_over_allowed": 0.0022778889082614934
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=0.3 nu=1",
+    "measured": 2.220446049250313e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 3.235277799624996e-13
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=0.3 nu=1000",
+    "measured": 1.6497914145929826e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 6.874696897366458e-11,
+    "err_over_allowed": 0.005283929793269923
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=0.3 nu=1000",
+    "measured": 1.3572476476042539e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.3620387220550247e-10,
+    "err_over_allowed": 0.00144344639843478
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=0.3 nu=1000",
+    "measured": 5.1958437552457326e-14,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 9.509834359818451e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=0.3 nu=0.001",
+    "measured": 1.1657341758564144e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 8.189225828341072e-12,
+    "err_over_allowed": 0.003541799094127126
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=0.3 nu=0.001",
+    "measured": 3.11972669919669e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 8.12644172746546e-12,
+    "err_over_allowed": 0.08517591643664611
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=0.3 nu=0.001",
+    "measured": 9.325873406851315e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 4.641198188609802e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=0.3 nu=1",
+    "measured": 4.107825191113079e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 8.473288577588e-12,
+    "err_over_allowed": 0.0023071511329937826
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=0.3 nu=1",
+    "measured": 6.328271240363392e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 8.825315368771409e-12,
+    "err_over_allowed": 0.0022086679522574856
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=0.3 nu=1",
+    "measured": 7.771561172376096e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 4.955995292635892e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=0.3 nu=1000",
+    "measured": 8.737455203799982e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.080583855174131e-10,
+    "err_over_allowed": 0.0007530244359602432
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=0.3 nu=1000",
+    "measured": 2.9387603461827894e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 6.088839055565233e-10,
+    "err_over_allowed": 0.0013862090911697924
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=0.3 nu=1000",
+    "measured": 4.496403249731884e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 2.905890433225101e-10
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=0.3 nu=0.001",
+    "measured": 5.362377208939506e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.7156434859779228e-11,
+    "err_over_allowed": 0.004598709040727334
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=0.3 nu=0.001",
+    "measured": 6.106226635438361e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.7008916566259084e-11,
+    "err_over_allowed": 0.24134692003827657
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=0.3 nu=0.001",
+    "measured": 8.215650382226158e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.4608321412623757e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=0.3 nu=1",
+    "measured": 7.327471962526033e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.7550379308921095e-11,
+    "err_over_allowed": 0.0012915423662925609
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=0.3 nu=1",
+    "measured": 1.4210854715202004e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.8064070089809573e-11,
+    "err_over_allowed": 0.0032150629565216825
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=0.3 nu=1",
+    "measured": 3.219646771412954e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.5063452036413508e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=0.3 nu=1000",
+    "measured": 1.438849039914203e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.3290268860398937e-10,
+    "err_over_allowed": 0.002483403865734023
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=0.3 nu=1000",
+    "measured": 5.127009927718973e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 8.430329700842622e-10,
+    "err_over_allowed": 0.001357310911263012
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=0.3 nu=1000",
+    "measured": 2.0977664050292333e-13,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 3.8621970521769395e-10
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=-0.3 nu=0.001",
+    "measured": 3.885780586188048e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 7.588656991889087e-14,
+    "err_over_allowed": 0.02724431189459307
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=-0.3 nu=0.001",
+    "measured": 5.551115123125783e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 7.653231697164603e-14,
+    "err_over_allowed": 0.008228846651599054
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=-0.3 nu=0.001",
+    "measured": 8.326672684688674e-17,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.5576387148484154e-14
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=-0.3 nu=1",
+    "measured": 2.7755575615628914e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 9.673215408898107e-14,
+    "err_over_allowed": 0.003537541794109149
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=-0.3 nu=1",
+    "measured": 6.661338147750939e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.1716478489090492e-13,
+    "err_over_allowed": 0.005678953505390984
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=-0.3 nu=1",
+    "measured": 3.122502256758253e-17,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 2.176257099159728e-14
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=-0.3 nu=1000",
+    "measured": 3.5083047578154947e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.1400405834281648e-11,
+    "err_over_allowed": 0.0017295758480389938
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=-0.3 nu=1000",
+    "measured": 5.651035195342047e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.248877039141752e-11,
+    "err_over_allowed": 0.0016335275970611812
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=-0.3 nu=1000",
+    "measured": 6.5156213757688874e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 6.394707729536111e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=-0.3 nu=0.001",
+    "measured": 4.531098133769124e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.176574384777994e-13,
+    "err_over_allowed": 0.4999999998388124
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=-0.3 nu=0.001",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.1780111942974766e-13,
+    "err_over_allowed": 0.004353881814574532
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=-0.3 nu=0.001",
+    "measured": 4.0724713862743427e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 8.144942778405612e-16
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=-0.3 nu=1",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.348234244983006e-13,
+    "err_over_allowed": 0.0025483192691266358
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=-0.3 nu=1",
+    "measured": 7.771561172376096e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.524160033942499e-13,
+    "err_over_allowed": 0.00544931358204519
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=-0.3 nu=1",
+    "measured": 1.5146129380243427e-28,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 6.262330755142977e-25
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=-0.3 nu=1000",
+    "measured": 4.651834473179406e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.78375898630126e-11,
+    "err_over_allowed": 0.00260781158948239
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=-0.3 nu=1000",
+    "measured": 1.9692580899288714e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.583665637060028e-11,
+    "err_over_allowed": 0.0016161041154625687
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=-0.3 nu=1000",
+    "measured": 2.043465288884509e-26,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 3.681778221942263e-23
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=-0.3 nu=0.001",
+    "measured": 8.017349607747131e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.1771608167465292e-13,
+    "err_over_allowed": 0.5000000000002363
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=-0.3 nu=0.001",
+    "measured": 5.551115123125783e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.1800888550244418e-13,
+    "err_over_allowed": 0.006149029464791754
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=-0.3 nu=0.001",
+    "measured": 4.783874470147753e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 9.567748940296035e-16
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=-0.3 nu=1",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.3397977699996994e-13,
+    "err_over_allowed": 0.002007941657255133
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=-0.3 nu=1",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.5110004845136513e-13,
+    "err_over_allowed": 0.0010959964335548117
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=-0.3 nu=1",
+    "measured": 3.2626522339992623e-55,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.6656020246436662e-50
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=-0.3 nu=1000",
+    "measured": 4.629630012686903e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.7414302328608962e-11,
+    "err_over_allowed": 0.002750823182317019
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=-0.3 nu=1000",
+    "measured": 1.4099832412739488e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.4965482219884206e-11,
+    "err_over_allowed": 0.004032450085971903
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=-0.3 nu=1000",
+    "measured": 2.25530835675199e-53,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 4.275146679936821e-49
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=0.05 nu=0.001",
+    "measured": 8.881784197001252e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.0182564041203254e-13,
+    "err_over_allowed": 0.00487228874422988
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=0.05 nu=0.001",
+    "measured": 8.881784197001252e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.0216561018641094e-13,
+    "err_over_allowed": 0.004819502726842482
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=0.05 nu=0.001",
+    "measured": 2.498001805406602e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.1712059645174237e-13
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=0.05 nu=1",
+    "measured": 4.996003610813204e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.547759391031258e-13,
+    "err_over_allowed": 0.0025744819947802486
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=0.05 nu=1",
+    "measured": 5.551115123125783e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.101882824013073e-13,
+    "err_over_allowed": 0.002346133154547798
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=0.05 nu=1",
+    "measured": 1.3877787807814457e-17,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.6550442696133543e-13
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=0.05 nu=1000",
+    "measured": 1.0158540675320182e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 5.36633353253228e-11,
+    "err_over_allowed": 0.0025033128882716695
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=0.05 nu=1000",
+    "measured": 1.6064927166326015e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.0742612563359443e-10,
+    "err_over_allowed": 0.0027877238296597994
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=0.05 nu=1000",
+    "measured": 9.575673587391975e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 4.823134423115174e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=0.05 nu=0.001",
+    "measured": 6.938893903907228e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.465187816809712e-11,
+    "err_over_allowed": 0.0029330379977677732
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=0.05 nu=0.001",
+    "measured": 8.204548151979907e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.4484628525271627e-11,
+    "err_over_allowed": 0.03522652084317913
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=0.05 nu=0.001",
+    "measured": 8.631984016460592e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 3.446997507068867e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=0.05 nu=1",
+    "measured": 5.88418203051333e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.5347770457339838e-11,
+    "err_over_allowed": 0.0009795903250354628
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=0.05 nu=1",
+    "measured": 9.658940314238862e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.615521827470472e-11,
+    "err_over_allowed": 0.000862724513612531
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=0.05 nu=1",
+    "measured": 5.065392549852277e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 3.6278534066369528e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=0.05 nu=1000",
+    "measured": 4.086730953645201e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 7.26011543095362e-10,
+    "err_over_allowed": 0.0007654576853198958
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=0.05 nu=1000",
+    "measured": 2.253197628476755e-12,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.4313745295306948e-09,
+    "err_over_allowed": 0.002213255539730094
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=0.05 nu=1000",
+    "measured": 1.030980856242536e-13,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.6694035749595779e-10
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=0.05 nu=0.001",
+    "measured": 3.603783937933258e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.2770866255867164e-10,
+    "err_over_allowed": 0.002830565991118126
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=0.05 nu=0.001",
+    "measured": 2.785549568784518e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.2660348841058416e-10,
+    "err_over_allowed": 0.12512998193151426
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=0.05 nu=0.001",
+    "measured": 7.258083023486961e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.4499701589758771e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=0.05 nu=1",
+    "measured": 6.572520305780927e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.2894840688047984e-10,
+    "err_over_allowed": 0.0005253235564219107
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=0.05 nu=1",
+    "measured": 6.80566714095221e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.3088604298235618e-10,
+    "err_over_allowed": 0.0011598222190146034
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=0.05 nu=1",
+    "measured": 9.020562075079397e-17,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.4849836623745785e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=0.05 nu=1000",
+    "measured": 1.0044187703783791e-12,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.510312562353183e-09,
+    "err_over_allowed": 0.0022859026314528946
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=0.05 nu=1000",
+    "measured": 1.2611023336717153e-12,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.9011047569410017e-09,
+    "err_over_allowed": 0.002370547074998467
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=0.05 nu=1000",
+    "measured": 7.888828479352128e-14,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 2.850056639928772e-10
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=-0.05 nu=0.001",
+    "measured": 1.2212453270876722e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6461510151453265e-13,
+    "err_over_allowed": 0.007397268109327032
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=-0.05 nu=0.001",
+    "measured": 4.996003610813204e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.65304286823423e-13,
+    "err_over_allowed": 0.004116983205255107
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=-0.05 nu=0.001",
+    "measured": 2.7755575615628914e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 7.476130575673185e-14
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=-0.05 nu=1",
+    "measured": 1.1102230246251565e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.0666059990961494e-13,
+    "err_over_allowed": 0.00628908205728323
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=-0.05 nu=1",
+    "measured": 8.881784197001252e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.5309646933583763e-13,
+    "err_over_allowed": 0.0035063100629255566
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=-0.05 nu=1",
+    "measured": 9.71445146547012e-17,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.0552594586381593e-13
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=-0.05 nu=1000",
+    "measured": 7.416289804496046e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.337434254082485e-11,
+    "err_over_allowed": 0.0027913033393772314
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=-0.05 nu=1000",
+    "measured": 3.6426417437951386e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 8.686056650340003e-11,
+    "err_over_allowed": 0.005438153029954605
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=-0.05 nu=1000",
+    "measured": 5.113964807179627e-14,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 3.0741933923574476e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=-0.05 nu=0.001",
+    "measured": 9.43689570931383e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.826916764038593e-12,
+    "err_over_allowed": 0.2108162161665328
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=-0.05 nu=0.001",
+    "measured": 1.2823075934420558e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.853498727851433e-12,
+    "err_over_allowed": 0.0033806183145842416
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=-0.05 nu=0.001",
+    "measured": 2.8860377629391643e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 3.011521243845414e-14
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=-0.05 nu=1",
+    "measured": 3.1086244689504383e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.983431846551033e-12,
+    "err_over_allowed": 0.0013603682061112117
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=-0.05 nu=1",
+    "measured": 3.552713678800501e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.1453456127194866e-12,
+    "err_over_allowed": 0.0011174821544960459
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=-0.05 nu=1",
+    "measured": 3.7947076036992655e-19,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 2.5707615760112004e-14
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=-0.05 nu=1000",
+    "measured": 1.6209256159527285e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.5947405893782131e-10,
+    "err_over_allowed": 0.0021567605047645637
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=-0.05 nu=1000",
+    "measured": 8.08242361927114e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.1650166790565436e-10,
+    "err_over_allowed": 0.0009047773899670616
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=-0.05 nu=1000",
+    "measured": 5.252959525692269e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.1833125598601706e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=-0.05 nu=0.001",
+    "measured": 4.801714581503802e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.204281149116153e-12,
+    "err_over_allowed": 0.4992218120726439
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=-0.05 nu=0.001",
+    "measured": 4.3298697960381105e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.2364352432937085e-12,
+    "err_over_allowed": 0.002101214179171727
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=-0.05 nu=0.001",
+    "measured": 1.7276947502583766e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 5.207420790435108e-15
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=-0.05 nu=1",
+    "measured": 1.9984014443252818e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.349725087960622e-12,
+    "err_over_allowed": 0.0011308938572388563
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=-0.05 nu=1",
+    "measured": 1.8318679906315083e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.493795913064416e-12,
+    "err_over_allowed": 0.000729244589971362
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=-0.05 nu=1",
+    "measured": 8.503416697045124e-22,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 4.776451891406278e-18
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=-0.05 nu=1000",
+    "measured": 2.431388423929093e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.4507678186652169e-10,
+    "err_over_allowed": 0.0017613625421340282
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=-0.05 nu=1000",
+    "measured": 5.221378884812111e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.8721558968724437e-10,
+    "err_over_allowed": 0.00262977024805249
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=-0.05 nu=1000",
+    "measured": 2.5099968507309072e-20,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 9.161044252317258e-17
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=1e-08 nu=0.001",
+    "measured": 1.6653345369377348e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.8374472457455675e-13,
+    "err_over_allowed": 0.009038801342242709
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=1e-08 nu=0.001",
+    "measured": 7.771561172376096e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.8567840281036727e-13,
+    "err_over_allowed": 0.005331789536477749
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=1e-08 nu=0.001",
+    "measured": 3.191891195797325e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 9.502531074514011e-14
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=1e-08 nu=1",
+    "measured": 8.881784197001252e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.3330179679193616e-13,
+    "err_over_allowed": 0.004998606160170738
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=1e-08 nu=1",
+    "measured": 6.661338147750939e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.8317251748536997e-13,
+    "err_over_allowed": 0.0023503902101476514
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=1e-08 nu=1",
+    "measured": 6.938893903907228e-17,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.3402894913879147e-13
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=1e-08 nu=1000",
+    "measured": 1.1024514634527804e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.9025186453630854e-11,
+    "err_over_allowed": 0.0028495540635124104
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=1e-08 nu=1000",
+    "measured": 1.7263968032921184e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 9.784829117395125e-11,
+    "err_over_allowed": 0.002095508501191808
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=1e-08 nu=1000",
+    "measured": 4.2743586448068527e-14,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 3.910605237125281e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=1e-08 nu=0.001",
+    "measured": 6.661338147750939e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.8416065791847925e-11,
+    "err_over_allowed": 0.003625921322350483
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=1e-08 nu=0.001",
+    "measured": 4.440892098500626e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.8458817660198362e-11,
+    "err_over_allowed": 0.002586860321067442
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=1e-08 nu=0.001",
+    "measured": 2.4077961846558082e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 9.569863663610285e-13
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=1e-08 nu=1",
+    "measured": 1.5654144647214707e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.89328060826837e-11,
+    "err_over_allowed": 0.0009394697546208561
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=1e-08 nu=1",
+    "measured": 2.2426505097428162e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.9511724200666093e-11,
+    "err_over_allowed": 0.0013264868833134343
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=1e-08 nu=1",
+    "measured": 2.7755575615628914e-17,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.0013463812028128e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=1e-08 nu=1000",
+    "measured": 2.293165657363261e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 5.448823283488666e-10,
+    "err_over_allowed": 0.0006509749699708673
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=1e-08 nu=1000",
+    "measured": 5.557776461273534e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.0731554072861059e-09,
+    "err_over_allowed": 0.0022471236300122847
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=1e-08 nu=1000",
+    "measured": 1.260970494687541e-14,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 4.388376033947537e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=1e-08 nu=0.001",
+    "measured": 3.319566843629218e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6589375315073226e-10,
+    "err_over_allowed": 0.0021866317847113095
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=1e-08 nu=0.001",
+    "measured": 3.949063298591682e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6621424232617486e-10,
+    "err_over_allowed": 0.0024330231928945856
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=1e-08 nu=0.001",
+    "measured": 6.730727086790012e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 2.874320701580609e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=1e-08 nu=1",
+    "measured": 1.1290968160437842e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6727390062661636e-10,
+    "err_over_allowed": 0.0009083409729513229
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=1e-08 nu=1",
+    "measured": 5.617728504603292e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6928677335581865e-10,
+    "err_over_allowed": 0.0005150833868911519
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=1e-08 nu=1",
+    "measured": 5.00901403688303e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 2.917248045358348e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=1e-08 nu=1000",
+    "measured": 5.131450819817474e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.7527562311026572e-09,
+    "err_over_allowed": 0.0012571970184546873
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=1e-08 nu=1000",
+    "measured": 9.859890681696015e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.361184458018314e-09,
+    "err_over_allowed": 0.000575638316941854
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=1e-08 nu=1000",
+    "measured": 1.5499754257852771e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 4.621353373167099e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=-1e-08 nu=0.001",
+    "measured": 7.771561172376096e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.8331617334395484e-13,
+    "err_over_allowed": 0.004230774428633784
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=-1e-08 nu=0.001",
+    "measured": 7.771561172376096e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.8516607324862967e-13,
+    "err_over_allowed": 0.004501128909705852
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=-1e-08 nu=0.001",
+    "measured": 1.3877787807814457e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 9.4888110405512e-14
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=-1e-08 nu=1",
+    "measured": 7.771561172376096e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.329796964742797e-13,
+    "err_over_allowed": 0.004012164186196966
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=-1e-08 nu=1",
+    "measured": 7.771561172376096e-16,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 2.8219094616597573e-13,
+    "err_over_allowed": 0.003998183519911913
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=-1e-08 nu=1",
+    "measured": 2.914335439641036e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.338772947964827e-13
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=10 s=-1e-08 nu=1000",
+    "measured": 8.115730310009894e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 4.9103114156200184e-11,
+    "err_over_allowed": 0.0016527754648361496
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=10 s=-1e-08 nu=1000",
+    "measured": 1.5265566588595902e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 9.80949872663453e-11,
+    "err_over_allowed": 0.0016028326927858714
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=10 s=-1e-08 nu=1000",
+    "measured": 4.017619570362285e-14,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 3.9122397931780913e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=-1e-08 nu=0.001",
+    "measured": 5.573319583618286e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.839559088896112e-11,
+    "err_over_allowed": 0.003388513980103698
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=-1e-08 nu=0.001",
+    "measured": 6.628031457012185e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.8458207932174747e-11,
+    "err_over_allowed": 0.00360964532940151
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=-1e-08 nu=0.001",
+    "measured": 2.6385144069607236e-15,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 9.569640511813047e-13
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=-1e-08 nu=1",
+    "measured": 1.9984014443252818e-15,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.8907449728583365e-11,
+    "err_over_allowed": 0.00023531555428635774
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=-1e-08 nu=1",
+    "measured": 1.1879386363489175e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.954728789903075e-11,
+    "err_over_allowed": 0.000726634201879083
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=-1e-08 nu=1",
+    "measured": 2.1684043449710089e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 1.0014315027536767e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=100 s=-1e-08 nu=1000",
+    "measured": 1.375566327510569e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 5.449711132381527e-10,
+    "err_over_allowed": 0.000944095908779522
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=100 s=-1e-08 nu=1000",
+    "measured": 4.331535130575048e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.0742027861893263e-09,
+    "err_over_allowed": 0.0004829684764754675
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=100 s=-1e-08 nu=1000",
+    "measured": 1.3565537582138631e-14,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 4.3927347998206884e-11
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=-1e-08 nu=0.001",
+    "measured": 4.269917752708352e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6589417494009346e-10,
+    "err_over_allowed": 0.002610016153171125
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=-1e-08 nu=0.001",
+    "measured": 3.9312997301976793e-13,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6619384312008052e-10,
+    "err_over_allowed": 0.0023912297637476315
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=-1e-08 nu=0.001",
+    "measured": 8.690964614643804e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 2.874011124274643e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=-1e-08 nu=1",
+    "measured": 3.164135620181696e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6728976340304998e-10,
+    "err_over_allowed": 0.00018920969670897645
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=-1e-08 nu=1",
+    "measured": 5.306866057708248e-14,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.6938222879631308e-10,
+    "err_over_allowed": 0.0003284617422273904
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=-1e-08 nu=1",
+    "measured": 1.8561541192951836e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 2.9177378004340073e-12
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "exp N=300 s=-1e-08 nu=1000",
+    "measured": 1.5052403767867872e-12,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 1.7534683113897783e-09,
+    "err_over_allowed": 0.0013999231559987417
+  },
+  {
+    "check": "constant selection u=phi_i(s)",
+    "case": "erl2 N=300 s=-1e-08 nu=1000",
+    "measured": 3.70448116626676e-12,
+    "tolerance": 1e-11,
+    "passed": true,
+    "max_bound": 3.3591675792367498e-09,
+    "err_over_allowed": 0.0011343169011355954
+  },
+  {
+    "check": "constant selection Delta p = 0",
+    "case": "N=300 s=-1e-08 nu=1000",
+    "measured": 3.804031742382641e-14,
+    "tolerance": "<= bound",
+    "passed": true,
+    "bound": 4.623583584353893e-11
+  },
+  {
+    "check": "N=2 production rates b+d=1",
+    "case": "s=-3",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "N=2 production rates b+d=1",
+    "case": "s=-2",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "N=2 production rates b+d=1",
+    "case": "s=-0.25",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "N=2 production rates b+d=1",
+    "case": "s=-0.2",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "N=2 production rates b+d=1",
+    "case": "s=0",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "N=2 production rates b+d=1",
+    "case": "s=0.25",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "N=2 production rates b+d=1",
+    "case": "s=0.3",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "N=2 production rates b+d=1",
+    "case": "s=1",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "N=2 production rates b+d=1",
+    "case": "s=2",
+    "measured": 0.0,
+    "tolerance": 8.881784197001252e-16,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(0.3,-0.2) nu=0.001",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(0.3,-0.2) nu=0.001",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(0.3,-0.2) nu=0.1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(0.3,-0.2) nu=0.1",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(0.3,-0.2) nu=1",
+    "measured": 0.0,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(0.3,-0.2) nu=1",
+    "measured": 0.0,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(0.3,-0.2) nu=10",
+    "measured": 5.551115123125783e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(0.3,-0.2) nu=10",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(0.3,-0.2) nu=1000",
+    "measured": 6.994405055138486e-15,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(0.3,-0.2) nu=1000",
+    "measured": 1.4765966227514582e-14,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(0.25,-0.25) nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(0.25,-0.25) nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(0.25,-0.25) nu=0.1",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(0.25,-0.25) nu=0.1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(0.25,-0.25) nu=1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(0.25,-0.25) nu=1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(0.25,-0.25) nu=10",
+    "measured": 4.996003610813204e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(0.25,-0.25) nu=10",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(0.25,-0.25) nu=1000",
+    "measured": 6.772360450213455e-15,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(0.25,-0.25) nu=1000",
+    "measured": 1.4432899320127035e-14,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(1,-2) nu=0.001",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(1,-2) nu=0.001",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(1,-2) nu=0.1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(1,-2) nu=0.1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(1,-2) nu=1",
+    "measured": 0.0,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(1,-2) nu=1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(1,-2) nu=10",
+    "measured": 4.996003610813204e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(1,-2) nu=10",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "exp s=(1,-2) nu=1000",
+    "measured": 5.88418203051333e-15,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "exp s=(1,-2) nu=1000",
+    "measured": 1.2212453270876722e-14,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(0.3,-0.2) nu=0.001",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(0.3,-0.2) nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(0.3,-0.2) nu=0.1",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(0.3,-0.2) nu=0.1",
+    "measured": 0.0,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(0.3,-0.2) nu=1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(0.3,-0.2) nu=1",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(0.3,-0.2) nu=10",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(0.3,-0.2) nu=10",
+    "measured": 4.440892098500626e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(0.3,-0.2) nu=1000",
+    "measured": 1.1213252548714081e-14,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(0.3,-0.2) nu=1000",
+    "measured": 1.765254609153999e-14,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(0.25,-0.25) nu=0.001",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(0.25,-0.25) nu=0.001",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(0.25,-0.25) nu=0.1",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(0.25,-0.25) nu=0.1",
+    "measured": 0.0,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(0.25,-0.25) nu=1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(0.25,-0.25) nu=1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(0.25,-0.25) nu=10",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(0.25,-0.25) nu=10",
+    "measured": 3.3306690738754696e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(0.25,-0.25) nu=1000",
+    "measured": 1.0824674490095276e-14,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(0.25,-0.25) nu=1000",
+    "measured": 1.7208456881689926e-14,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(1,-2) nu=0.001",
+    "measured": 4.163336342344337e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(1,-2) nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(1,-2) nu=0.1",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(1,-2) nu=0.1",
+    "measured": 0.0,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(1,-2) nu=1",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(1,-2) nu=1",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(1,-2) nu=10",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(1,-2) nu=10",
+    "measured": 3.885780586188048e-16,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 phase-conditioned closed form",
+    "case": "erl2 s=(1,-2) nu=1000",
+    "measured": 9.270362255620057e-15,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "N=2 stationary (B+ + B-)/2 (environment-insensitive)",
+    "case": "erl2 s=(1,-2) nu=1000",
+    "measured": 1.459943277382081e-14,
+    "tolerance": 1e-13,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=2 s=(0.3,-0.2) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      2,
+      2
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=2 s=(0.3,-0.2) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=2 s=(0.3,-0.2) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=2 s=(0.3,-0.2) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      2,
+      2
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=2 s=(0.3,-0.2) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=2 s=(0.3,-0.2) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=2 s=(0.7,-1.1) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      2,
+      2
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=2 s=(0.7,-1.1) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=2 s=(0.7,-1.1) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=2 s=(0.7,-1.1) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      2,
+      2
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=2 s=(0.7,-1.1) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=2 s=(0.7,-1.1) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=3 s=(0.3,-0.2) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      4,
+      4
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=3 s=(0.3,-0.2) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=3 s=(0.3,-0.2) nu=0.37",
+    "measured": 1.2523949556021742e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=3 s=(0.3,-0.2) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      4,
+      4
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=3 s=(0.3,-0.2) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=3 s=(0.3,-0.2) nu=25",
+    "measured": 7.568853837023273e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=3 s=(0.7,-1.1) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      4,
+      4
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=3 s=(0.7,-1.1) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=3 s=(0.7,-1.1) nu=0.37",
+    "measured": 1.1269394788748978e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=3 s=(0.7,-1.1) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      4,
+      4
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=3 s=(0.7,-1.1) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=3 s=(0.7,-1.1) nu=25",
+    "measured": 9.599552592857459e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=5 s=(0.3,-0.2) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      8,
+      8
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=5 s=(0.3,-0.2) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=5 s=(0.3,-0.2) nu=0.37",
+    "measured": 1.5616828352078717e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=5 s=(0.3,-0.2) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      8,
+      8
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=5 s=(0.3,-0.2) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=5 s=(0.3,-0.2) nu=25",
+    "measured": 1.0506718289388169e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=5 s=(0.7,-1.1) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      8,
+      8
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=5 s=(0.7,-1.1) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=5 s=(0.7,-1.1) nu=0.37",
+    "measured": 1.462274840646221e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=5 s=(0.7,-1.1) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      8,
+      8
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=5 s=(0.7,-1.1) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=5 s=(0.7,-1.1) nu=25",
+    "measured": 4.8153715060098043e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=10 s=(0.3,-0.2) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      18,
+      18
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=10 s=(0.3,-0.2) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=10 s=(0.3,-0.2) nu=0.37",
+    "measured": 8.269817688083103e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=10 s=(0.3,-0.2) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      18,
+      18
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=10 s=(0.3,-0.2) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=10 s=(0.3,-0.2) nu=25",
+    "measured": 8.881784197001253e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=10 s=(0.7,-1.1) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      18,
+      18
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=10 s=(0.7,-1.1) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=10 s=(0.7,-1.1) nu=0.37",
+    "measured": 7.785643521569149e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "exp N=10 s=(0.7,-1.1) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      18,
+      18
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "exp N=10 s=(0.7,-1.1) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "exp N=10 s=(0.7,-1.1) nu=25",
+    "measured": 9.51600391201311e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=2 s=(0.3,-0.2) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      4,
+      4
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=2 s=(0.3,-0.2) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=2 s=(0.3,-0.2) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=2 s=(0.3,-0.2) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      4,
+      4
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=2 s=(0.3,-0.2) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=2 s=(0.3,-0.2) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=2 s=(0.7,-1.1) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      4,
+      4
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=2 s=(0.7,-1.1) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=2 s=(0.7,-1.1) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=2 s=(0.7,-1.1) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      4,
+      4
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=2 s=(0.7,-1.1) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=2 s=(0.7,-1.1) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=3 s=(0.3,-0.2) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      8,
+      8
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=3 s=(0.3,-0.2) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=3 s=(0.3,-0.2) nu=0.37",
+    "measured": 1.0361584636572438e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=3 s=(0.3,-0.2) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      8,
+      8
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=3 s=(0.3,-0.2) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=3 s=(0.3,-0.2) nu=25",
+    "measured": 9.93527594928375e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=3 s=(0.7,-1.1) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      8,
+      8
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=3 s=(0.7,-1.1) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=3 s=(0.7,-1.1) nu=0.37",
+    "measured": 9.487735484752421e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=3 s=(0.7,-1.1) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      8,
+      8
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=3 s=(0.7,-1.1) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=3 s=(0.7,-1.1) nu=25",
+    "measured": 8.821482606653259e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=5 s=(0.3,-0.2) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      16,
+      16
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=5 s=(0.3,-0.2) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=5 s=(0.3,-0.2) nu=0.37",
+    "measured": 2.0728210245427893e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=5 s=(0.3,-0.2) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      16,
+      16
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=5 s=(0.3,-0.2) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=5 s=(0.3,-0.2) nu=25",
+    "measured": 4.2315442227054186e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=5 s=(0.7,-1.1) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      16,
+      16
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=5 s=(0.7,-1.1) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=5 s=(0.7,-1.1) nu=0.37",
+    "measured": 1.9552060685641957e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=5 s=(0.7,-1.1) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      16,
+      16
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=5 s=(0.7,-1.1) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=5 s=(0.7,-1.1) nu=25",
+    "measured": 1.180483394153654e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=10 s=(0.3,-0.2) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      36,
+      36
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=10 s=(0.3,-0.2) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=10 s=(0.3,-0.2) nu=0.37",
+    "measured": 1.5473491632406362e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=10 s=(0.3,-0.2) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      36,
+      36
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=10 s=(0.3,-0.2) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=10 s=(0.3,-0.2) nu=25",
+    "measured": 1.049665405100148e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=10 s=(0.7,-1.1) nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      36,
+      36
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=10 s=(0.7,-1.1) nu=0.37",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=10 s=(0.7,-1.1) nu=0.37",
+    "measured": 1.462274840646221e-16,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sparse Q_T == loop-assembled dense Q_T (rel)",
+    "case": "erl2 N=10 s=(0.7,-1.1) nu=25",
+    "measured": 0.0,
+    "tolerance": 1e-14,
+    "passed": true,
+    "shape": [
+      36,
+      36
+    ]
+  },
+  {
+    "check": "off-diagonal entries >= 0",
+    "case": "erl2 N=10 s=(0.7,-1.1) nu=25",
+    "measured": -0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "row sums = -(absorption rates)",
+    "case": "erl2 N=10 s=(0.7,-1.1) nu=25",
+    "measured": 7.624338217848857e-17,
+    "tolerance": 1e-14,
+    "passed": true
+  },
+  {
+    "check": "sign pattern from matrix == env.signs",
+    "case": "exp nu=0.001",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true,
+    "pattern": [
+      1,
+      -1
+    ]
+  },
+  {
+    "check": "per-phase mean time to leave sign (x nu)",
+    "case": "exp nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "values_times_nu": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign +1",
+    "case": "exp nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 1.0
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign -1",
+    "case": "exp nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 1.0
+  },
+  {
+    "check": "stationary phases uniform, sign occupancy 1/2",
+    "case": "exp nu=0.001",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "C(t) at t=pi/nu matches closed form",
+    "case": "exp nu=0.001",
+    "measured": 7.589415207398531e-18,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.001867442731707997,
+    "C_exp_formula": 0.0018674427317079893
+  },
+  {
+    "check": "C(t) at t=pi/(2nu) matches closed form",
+    "case": "exp nu=0.001",
+    "measured": 2.0816681711721685e-17,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.04321391826377228,
+    "C_exp_formula": 0.04321391826377226
+  },
+  {
+    "check": "C(t) at t=0.21/nu matches closed form",
+    "case": "exp nu=0.001",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.6570468198150569,
+    "C_exp_formula": 0.6570468198150567
+  },
+  {
+    "check": "sign pattern from matrix == env.signs",
+    "case": "exp nu=0.37",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true,
+    "pattern": [
+      1,
+      -1
+    ]
+  },
+  {
+    "check": "per-phase mean time to leave sign (x nu)",
+    "case": "exp nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "values_times_nu": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign +1",
+    "case": "exp nu=0.37",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 1.0000000000000002
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign -1",
+    "case": "exp nu=0.37",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 1.0000000000000002
+  },
+  {
+    "check": "stationary phases uniform, sign occupancy 1/2",
+    "case": "exp nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "C(t) at t=pi/nu matches closed form",
+    "case": "exp nu=0.37",
+    "measured": 7.37257477290143e-18,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.0018674427317079967,
+    "C_exp_formula": 0.0018674427317079893
+  },
+  {
+    "check": "C(t) at t=pi/(2nu) matches closed form",
+    "case": "exp nu=0.37",
+    "measured": 1.3877787807814457e-17,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.04321391826377227,
+    "C_exp_formula": 0.04321391826377226
+  },
+  {
+    "check": "C(t) at t=0.21/nu matches closed form",
+    "case": "exp nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.6570468198150567,
+    "C_exp_formula": 0.6570468198150567
+  },
+  {
+    "check": "sign pattern from matrix == env.signs",
+    "case": "exp nu=1000",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true,
+    "pattern": [
+      1,
+      -1
+    ]
+  },
+  {
+    "check": "per-phase mean time to leave sign (x nu)",
+    "case": "exp nu=1000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "values_times_nu": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign +1",
+    "case": "exp nu=1000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 1.0
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign -1",
+    "case": "exp nu=1000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 1.0
+  },
+  {
+    "check": "stationary phases uniform, sign occupancy 1/2",
+    "case": "exp nu=1000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "C(t) at t=pi/nu matches closed form",
+    "case": "exp nu=1000",
+    "measured": 7.37257477290143e-18,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.0018674427317079967,
+    "C_exp_formula": 0.0018674427317079893
+  },
+  {
+    "check": "C(t) at t=pi/(2nu) matches closed form",
+    "case": "exp nu=1000",
+    "measured": 1.3877787807814457e-17,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.04321391826377227,
+    "C_exp_formula": 0.04321391826377226
+  },
+  {
+    "check": "C(t) at t=0.21/nu matches closed form",
+    "case": "exp nu=1000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.6570468198150567,
+    "C_exp_formula": 0.6570468198150567
+  },
+  {
+    "check": "sign pattern from matrix == env.signs",
+    "case": "erl2 nu=0.001",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true,
+    "pattern": [
+      1,
+      1,
+      -1,
+      -1
+    ]
+  },
+  {
+    "check": "per-phase mean time to leave sign (x nu)",
+    "case": "erl2 nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "values_times_nu": [
+      1.0,
+      0.5,
+      1.0,
+      0.5
+    ]
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign +1",
+    "case": "erl2 nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 0.5
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign -1",
+    "case": "erl2 nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 0.5
+  },
+  {
+    "check": "stationary phases uniform, sign occupancy 1/2",
+    "case": "erl2 nu=0.001",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "C(t) at t=pi/nu matches closed form",
+    "case": "erl2 nu=0.001",
+    "measured": 6.7220534694101275e-18,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.0018674427317079826,
+    "C_exp_formula": 0.0018674427317079893
+  },
+  {
+    "check": "C(t) at t=pi/(2nu) matches closed form",
+    "case": "erl2 nu=0.001",
+    "measured": 2.7755575615628914e-17,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": -0.04321391826377223,
+    "C_exp_formula": 0.04321391826377226
+  },
+  {
+    "check": "C(t) at t=0.21/nu matches closed form",
+    "case": "erl2 nu=0.001",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.5999421844405023,
+    "C_exp_formula": 0.6570468198150567
+  },
+  {
+    "check": "sign pattern from matrix == env.signs",
+    "case": "erl2 nu=0.37",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true,
+    "pattern": [
+      1,
+      1,
+      -1,
+      -1
+    ]
+  },
+  {
+    "check": "per-phase mean time to leave sign (x nu)",
+    "case": "erl2 nu=0.37",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "values_times_nu": [
+      1.0,
+      0.5,
+      1.0,
+      0.5
+    ]
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign +1",
+    "case": "erl2 nu=0.37",
+    "measured": 3.3306690738754696e-16,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 0.5000000000000003
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign -1",
+    "case": "erl2 nu=0.37",
+    "measured": 3.3306690738754696e-16,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 0.5000000000000003
+  },
+  {
+    "check": "stationary phases uniform, sign occupancy 1/2",
+    "case": "erl2 nu=0.37",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "C(t) at t=pi/nu matches closed form",
+    "case": "erl2 nu=0.37",
+    "measured": 6.288372600415926e-18,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.001867442731707983,
+    "C_exp_formula": 0.0018674427317079893
+  },
+  {
+    "check": "C(t) at t=pi/(2nu) matches closed form",
+    "case": "erl2 nu=0.37",
+    "measured": 2.0816681711721685e-17,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": -0.04321391826377224,
+    "C_exp_formula": 0.04321391826377226
+  },
+  {
+    "check": "C(t) at t=0.21/nu matches closed form",
+    "case": "erl2 nu=0.37",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.5999421844405025,
+    "C_exp_formula": 0.6570468198150567
+  },
+  {
+    "check": "sign pattern from matrix == env.signs",
+    "case": "erl2 nu=1000",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true,
+    "pattern": [
+      1,
+      1,
+      -1,
+      -1
+    ]
+  },
+  {
+    "check": "per-phase mean time to leave sign (x nu)",
+    "case": "erl2 nu=1000",
+    "measured": 0.0,
+    "tolerance": 1e-12,
+    "passed": true,
+    "values_times_nu": [
+      1.0,
+      0.5,
+      1.0,
+      0.5
+    ]
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign +1",
+    "case": "erl2 nu=1000",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 0.5000000000000001
+  },
+  {
+    "check": "fresh episode mean=1/nu, var=1/(k nu^2), sign -1",
+    "case": "erl2 nu=1000",
+    "measured": 1.1102230246251565e-16,
+    "tolerance": 1e-12,
+    "passed": true,
+    "mean_times_nu": 1.0,
+    "var_times_nu2": 0.5000000000000001
+  },
+  {
+    "check": "stationary phases uniform, sign occupancy 1/2",
+    "case": "erl2 nu=1000",
+    "measured": 5.551115123125783e-17,
+    "tolerance": 1e-12,
+    "passed": true
+  },
+  {
+    "check": "C(t) at t=pi/nu matches closed form",
+    "case": "erl2 nu=1000",
+    "measured": 6.288372600415926e-18,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.001867442731707983,
+    "C_exp_formula": 0.0018674427317079893
+  },
+  {
+    "check": "C(t) at t=pi/(2nu) matches closed form",
+    "case": "erl2 nu=1000",
+    "measured": 2.7755575615628914e-17,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": -0.04321391826377223,
+    "C_exp_formula": 0.04321391826377226
+  },
+  {
+    "check": "C(t) at t=0.21/nu matches closed form",
+    "case": "erl2 nu=1000",
+    "measured": 2.220446049250313e-16,
+    "tolerance": 1e-12,
+    "passed": true,
+    "C": 0.5999421844405025,
+    "C_exp_formula": 0.6570468198150567
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "exp N=10 nu=0.01",
+    "measured": 1.1102230246251565e-15,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0034645628516078828
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "exp N=10 nu=0.01",
+    "measured": 4.440892098500626e-16,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.002358638589279481
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "exp N=10 nu=0.01",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "exp N=10 nu=1",
+    "measured": 7.216449660063518e-16,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0021936883807834318
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "exp N=10 nu=1",
+    "measured": 2.220446049250313e-16,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.001048973775043091
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "exp N=10 nu=1",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "exp N=10 nu=100",
+    "measured": 1.8096635301390052e-14,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0039882334707183305
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "exp N=10 nu=100",
+    "measured": 9.658940314238862e-15,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0016002989816882806
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "exp N=10 nu=100",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "exp N=50 nu=0.01",
+    "measured": 1.6930901125533637e-14,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.006962658021094445
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "exp N=50 nu=0.01",
+    "measured": 1.3322676295501878e-15,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.014646945682145527
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "exp N=50 nu=0.01",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "exp N=50 nu=1",
+    "measured": 4.440892098500626e-15,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0007785112264114322
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "exp N=50 nu=1",
+    "measured": 1.2212453270876722e-14,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0012743026512836992
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "exp N=50 nu=1",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "exp N=50 nu=100",
+    "measured": 1.0436096431476471e-14,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.000938754988366055
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "exp N=50 nu=100",
+    "measured": 5.6288307348495437e-14,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0006415235573389441
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "exp N=50 nu=100",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "erl2 N=10 nu=0.01",
+    "measured": 1.27675647831893e-15,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.004189882047474035
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "erl2 N=10 nu=0.01",
+    "measured": 7.216449660063518e-16,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0030106651574987346
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "erl2 N=10 nu=0.01",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "erl2 N=10 nu=1",
+    "measured": 1.27675647831893e-15,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0023747639111622305
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "erl2 N=10 nu=1",
+    "measured": 6.106226635438361e-16,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.001239322895887771
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "erl2 N=10 nu=1",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "erl2 N=10 nu=100",
+    "measured": 1.8096635301390052e-14,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0015097592027741122
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "erl2 N=10 nu=100",
+    "measured": 1.5210055437364645e-14,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0008877964285687126
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "erl2 N=10 nu=100",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "erl2 N=50 nu=0.01",
+    "measured": 1.3516965324811281e-14,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.043483366403370555
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "erl2 N=50 nu=0.01",
+    "measured": 1.7208456881689926e-14,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0738905142550985
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "erl2 N=50 nu=0.01",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "erl2 N=50 nu=1",
+    "measured": 2.7755575615628914e-15,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0005834488485748963
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "erl2 N=50 nu=1",
+    "measured": 3.3306690738754696e-15,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0005634758157021928
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "erl2 N=50 nu=1",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "mutant<->resident relabeling",
+    "case": "erl2 N=50 nu=100",
+    "measured": 2.942091015256665e-14,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0005700228531164989
+  },
+  {
+    "check": "sign swap + half-cycle shift",
+    "case": "erl2 N=50 nu=100",
+    "measured": 4.3853809472693683e-14,
+    "tolerance": "<= bounds",
+    "passed": true,
+    "err_over_allowed": 0.0004689747856459448
+  },
+  {
+    "check": "u nondecreasing in i",
+    "case": "erl2 N=50 nu=100",
+    "measured": 0.0,
+    "tolerance": 0.0,
+    "passed": true
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "exp N=6 nu=0.001",
+    "measured": 4.440892098500626e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 8.701625925276602e-14,
+    "bound_over_error": 195.94319637296576
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "exp N=6 nu=1",
+    "measured": 2.220446049250313e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 9.867930779967554e-14,
+    "bound_over_error": 444.41209383579724
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "exp N=6 nu=1000",
+    "measured": 5.762057497804562e-14,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 2.9036403332212577e-11,
+    "bound_over_error": 503.924220528447
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "exp N=6 nu=100000",
+    "measured": 3.99003052820035e-12,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 2.9246930939877936e-09,
+    "bound_over_error": 733.0001796519931
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "exp N=10 nu=0.001",
+    "measured": 9.992007221626409e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 2.549676264340328e-13,
+    "bound_over_error": 255.1715794221889
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "exp N=10 nu=1",
+    "measured": 4.440892098500626e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 2.5195665561777325e-13,
+    "bound_over_error": 567.35595017686
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "exp N=10 nu=1000",
+    "measured": 1.673106098110111e-13,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 5.464800181309358e-11,
+    "bound_over_error": 326.626039285986
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "exp N=10 nu=100000",
+    "measured": 1.0225598146007542e-11,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 5.484533058555103e-09,
+    "bound_over_error": 536.3532754019354
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "erl2 N=6 nu=0.001",
+    "measured": 6.661338147750939e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 8.735135431136602e-14,
+    "bound_over_error": 131.1318422423254
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "erl2 N=6 nu=1",
+    "measured": 4.440892098500626e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 1.2917883733786467e-13,
+    "bound_over_error": 290.8848818494806
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "erl2 N=6 nu=1000",
+    "measured": 1.1379786002407855e-13,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 5.842900977898382e-11,
+    "bound_over_error": 513.4455934990413
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "erl2 N=6 nu=100000",
+    "measured": 9.971246051065918e-12,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 5.906068237939535e-09,
+    "bound_over_error": 592.3099487960365
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "erl2 N=10 nu=0.001",
+    "measured": 9.992007221626409e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 2.538624390808623e-13,
+    "bound_over_error": 254.0655080106526
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "erl2 N=10 nu=1",
+    "measured": 5.551115123125783e-16,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 3.115311169403511e-13,
+    "bound_over_error": 561.2045688667519
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "erl2 N=10 nu=1000",
+    "measured": 1.0169642905566434e-13,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 1.0968498134778916e-10,
+    "bound_over_error": 1078.5529282228015
+  },
+  {
+    "check": "float error <= componentwise bound (mpmath 50 digits)",
+    "case": "erl2 N=10 nu=100000",
+    "measured": 1.2853718089900212e-11,
+    "tolerance": "<= bound",
+    "passed": true,
+    "max_bound": 1.1006351060991417e-08,
+    "bound_over_error": 856.2776143067615
+  },
+  {
+    "check": "slow limit convergence slope (p_stat and phase-conditioned)",
+    "case": "exp N=30",
+    "measured": 0.9995865966563253,
+    "tolerance": "+1+-0.2",
+    "passed": true,
+    "phase_slope": 0.9995969126110795,
+    "n_fit": 3,
+    "dev_at_extreme": 1.2090345763993149e-06
+  },
+  {
+    "check": "fast limit convergence slope (p_stat and phase-conditioned)",
+    "case": "exp N=30",
+    "measured": -1.0007991968382333,
+    "tolerance": "-1+-0.2",
+    "passed": true,
+    "phase_slope": -0.9993854638953157,
+    "n_fit": 4,
+    "dev_at_extreme": 1.9529215300462255e-08
+  },
+  {
+    "check": "slow limit convergence slope (p_stat and phase-conditioned)",
+    "case": "erl2 N=30",
+    "measured": 0.9999986044730619,
+    "tolerance": "+1+-0.2",
+    "passed": true,
+    "phase_slope": 0.9996339981695932,
+    "n_fit": 3,
+    "dev_at_extreme": 1.2090578482282233e-06
+  },
+  {
+    "check": "fast limit convergence slope (p_stat and phase-conditioned)",
+    "case": "erl2 N=30",
+    "measured": -1.0002415210329092,
+    "tolerance": "-1+-0.2",
+    "passed": true,
+    "phase_slope": -0.9998984410159688,
+    "n_fit": 4,
+    "dev_at_extreme": 9.762413599734288e-09
+  },
+  {
+    "check": "Delta p slow-end order",
+    "case": "N=30",
+    "measured": 1.9988661775824283,
+    "tolerance": "+2+-0.2",
+    "passed": true,
+    "n_fit": 3
+  },
+  {
+    "check": "Delta p fast-end order",
+    "case": "N=30",
+    "measured": -1.0013546165318166,
+    "tolerance": "-1+-0.2",
+    "passed": true,
+    "n_fit": 4
+  },
+  {
+    "check": "slow limit convergence slope (p_stat and phase-conditioned)",
+    "case": "exp N=100",
+    "measured": 0.9993670672146908,
+    "tolerance": "+1+-0.2",
+    "passed": true,
+    "phase_slope": 0.9993795579031084,
+    "n_fit": 3,
+    "dev_at_extreme": 2.416422281575903e-06
+  },
+  {
+    "check": "fast limit convergence slope (p_stat and phase-conditioned)",
+    "case": "exp N=100",
+    "measured": -0.9959530539771466,
+    "tolerance": "-1+-0.2",
+    "passed": true,
+    "phase_slope": -0.997317316980649,
+    "n_fit": 4,
+    "dev_at_extreme": 4.5597962169963147e-08
+  },
+  {
+    "check": "slow limit convergence slope (p_stat and phase-conditioned)",
+    "case": "erl2 N=100",
+    "measured": 0.9999971612838475,
+    "tolerance": "+1+-0.2",
+    "passed": true,
+    "phase_slope": 0.9994731044412992,
+    "n_fit": 3,
+    "dev_at_extreme": 2.416493528112351e-06
+  },
+  {
+    "check": "fast limit convergence slope (p_stat and phase-conditioned)",
+    "case": "erl2 N=100",
+    "measured": -0.998277994718836,
+    "tolerance": "-1+-0.2",
+    "passed": true,
+    "phase_slope": -0.9985836530869359,
+    "n_fit": 4,
+    "dev_at_extreme": 2.2800767926489662e-08
+  },
+  {
+    "check": "Delta p slow-end order",
+    "case": "N=100",
+    "measured": 1.998410752353839,
+    "tolerance": "+2+-0.2",
+    "passed": true,
+    "n_fit": 3
+  },
+  {
+    "check": "Delta p fast-end order",
+    "case": "N=100",
+    "measured": -0.9935880423926122,
+    "tolerance": "-1+-0.2",
+    "passed": true,
+    "n_fit": 4
+  },
+  {
+    "check": "slow limit convergence slope (p_stat and phase-conditioned)",
+    "case": "exp N=300",
+    "measured": 0.9991651814302536,
+    "tolerance": "+1+-0.2",
+    "passed": true,
+    "phase_slope": 0.9991794459266934,
+    "n_fit": 3,
+    "dev_at_extreme": 3.412144502085157e-06
+  },
+  {
+    "check": "fast limit convergence slope (p_stat and phase-conditioned)",
+    "case": "exp N=300",
+    "measured": -1.0014692400702538,
+    "tolerance": "-1+-0.2",
+    "passed": true,
+    "phase_slope": -0.9992332164926638,
+    "n_fit": 4,
+    "dev_at_extreme": 3.454254335344409e-08
+  },
+  {
+    "check": "slow limit convergence slope (p_stat and phase-conditioned)",
+    "case": "erl2 N=300",
+    "measured": 0.9999953183074874,
+    "tolerance": "+1+-0.2",
+    "passed": true,
+    "phase_slope": 0.9993222064745872,
+    "n_fit": 3,
+    "dev_at_extreme": 3.4122772468725415e-06
+  },
+  {
+    "check": "fast limit convergence slope (p_stat and phase-conditioned)",
+    "case": "erl2 N=300",
+    "measured": -1.0009815176940409,
+    "tolerance": "-1+-0.2",
+    "passed": true,
+    "phase_slope": -0.9991720045722962,
+    "n_fit": 4,
+    "dev_at_extreme": 1.7271737290380784e-08
+  },
+  {
+    "check": "Delta p slow-end order",
+    "case": "N=300",
+    "measured": 1.9979858427428776,
+    "tolerance": "+2+-0.2",
+    "passed": true,
+    "n_fit": 3
+  },
+  {
+    "check": "Delta p fast-end order",
+    "case": "N=300",
+    "measured": -1.0019552335551147,
+    "tolerance": "-1+-0.2",
+    "passed": true,
+    "n_fit": 4
+  }
+]

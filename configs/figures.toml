@@ -1,0 +1,11 @@
+# Which saved runs each figure reads. Re-plotting never recomputes the model:
+#   python -m allele_memory plot --figure all
+# To update a figure after a new run, change the run directory here (and record why in results/SUPERSEDED.md).
+[runs]
+validation    = "results/validation_20261128T223111Z_27b45f4e"
+main_curve    = "results/main_curve_20261128T223603Z_1ef0c915"
+nsweep        = "results/nsweep_20261128T223603Z_e4962c05"
+alt_selection = "results/alt_selection_20261128T223603Z_43944a66"
+mc_selected   = "results/mc_selected_20261128T223750Z_9c479375"
+mc_dp         = "results/mc_dp_20261128T223750Z_0a50de15"
+mc_followup   = "results/mc_followup_20261128T223925Z_e44e9db0"   # reported in validation docs only

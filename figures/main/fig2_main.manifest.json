@@ -1,0 +1,40 @@
+{
+  "figure": "fig2_main",
+  "outputs": {
+    "pdf": "figures/main/fig2_main.pdf",
+    "svg": "figures/main/fig2_main.svg",
+    "png": "figures/main/fig2_main.png"
+  },
+  "size_mm": [
+    86.0,
+    88.0
+  ],
+  "inputs_sha256": {
+    "results/main_curve_20261128T223603Z_1ef0c915/contrast.csv": "1c1b6d4f1429148c1b0365320f6b704fd682dfec3715a5e9ddec04d1e48f2e68",
+    "results/main_curve_20261128T223603Z_1ef0c915/crossings.csv": "68a927af1b5279604b679305e2d697cfd728650b105855ac95a2bcfda33fd043",
+    "results/mc_selected_20261128T223750Z_9c479375/mc_models.csv": "42a57d302c8ef13ed192c0bcd546590d85001128789566e9ff011cec5bee56a6",
+    "results/mc_dp_20261128T223750Z_0a50de15/mc_models.csv": "eec1c6e3ac061b5c92b7ad5b17eacbb4acefcfbed22b444984f9de7ae5d39c31",
+    "results/mc_dp_20261128T223750Z_0a50de15/mc_dp.csv": "aa558b3a15eaff3e55406fb44d6b36e7034b3ad7addb27d45fbe82eb2d1048e2"
+  },
+  "runs": {
+    "main_curve": "results/main_curve_20261128T223603Z_1ef0c915",
+    "mc_selected": "results/mc_selected_20261128T223750Z_9c479375",
+    "mc_dp": "results/mc_dp_20261128T223750Z_0a50de15"
+  },
+  "command": "python -m allele_memory plot --figure fig2",
+  "created_utc": "2026-11-28T22:43:51+00:00",
+  "software": {
+    "python": "3.9.25",
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.9.4",
+    "hostname": "submit00.mit.edu",
+    "src_sha256": "f529cb2d0110511d23385cfa3bca332afa59a82738dba9e8104c4a8027ff2b86"
+  },
+  "content": {
+    "a": "backward-equation p_stat (lines), closed-form limits (reference lines), Gillespie estimates with Wilson 95% intervals (symbols)",
+    "b": "Delta p = transformation of (a); Gillespie Delta p with normal 95% CI at the two pre-registered Delta-p-resolving points"
+  },
+  "parameters": "N=100, s_plus=0.3, s_minus=-0.2, stationary introduction",
+  "caption_key": "fig:main"
+}

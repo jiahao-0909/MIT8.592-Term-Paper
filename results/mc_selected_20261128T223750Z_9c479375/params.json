@@ -1,0 +1,135 @@
+{
+  "name": "mc_selected",
+  "description": "Gillespie checks at N in {30,100} x nu in {0.01,0.1,1,10} (rates mode) plus one attempt-level point.",
+  "root_seed": 20261128101,
+  "chunk": 200000,
+  "max_events": 10000000,
+  "points": [
+    {
+      "id": 1,
+      "role": "check",
+      "mode": "rates",
+      "N": 30,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 0.01,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 100000
+    },
+    {
+      "id": 2,
+      "role": "check",
+      "mode": "rates",
+      "N": 30,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 0.1,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 100000
+    },
+    {
+      "id": 3,
+      "role": "check",
+      "mode": "rates",
+      "N": 30,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 1.0,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 100000
+    },
+    {
+      "id": 4,
+      "role": "check",
+      "mode": "rates",
+      "N": 30,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 10.0,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 100000
+    },
+    {
+      "id": 5,
+      "role": "check",
+      "mode": "rates",
+      "N": 100,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 0.01,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 100000
+    },
+    {
+      "id": 6,
+      "role": "check",
+      "mode": "rates",
+      "N": 100,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 0.1,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 100000
+    },
+    {
+      "id": 7,
+      "role": "check",
+      "mode": "rates",
+      "N": 100,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 1.0,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 100000
+    },
+    {
+      "id": 8,
+      "role": "check",
+      "mode": "rates",
+      "N": 100,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 10.0,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 100000
+    },
+    {
+      "id": 9,
+      "role": "attempts_check",
+      "mode": "attempts",
+      "N": 30,
+      "s_plus": 0.3,
+      "s_minus": -0.2,
+      "nu": 0.1,
+      "models": [
+        "exp",
+        "erl2"
+      ],
+      "n_per_model": 100000
+    }
+  ]
+}

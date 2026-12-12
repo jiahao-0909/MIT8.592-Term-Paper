@@ -1,0 +1,9 @@
+{
+  "run_id": "main_curve_20261128T223603Z_1ef0c915",
+  "name": "main_curve",
+  "config_hash": "1ef0c915",
+  "started_utc": "2026-11-28T22:36:03+00:00",
+  "force_new": false,
+  "reason": null,
+  "config_path": "configs/main_curve.toml"
+}

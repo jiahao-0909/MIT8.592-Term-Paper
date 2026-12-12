@@ -1,0 +1,9 @@
+{
+  "run_id": "alt_selection_20261128T223603Z_43944a66",
+  "name": "alt_selection",
+  "config_hash": "43944a66",
+  "started_utc": "2026-11-28T22:36:03+00:00",
+  "force_new": false,
+  "reason": null,
+  "config_path": "configs/alt_selection.toml"
+}

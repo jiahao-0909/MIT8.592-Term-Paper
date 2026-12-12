@@ -1,0 +1,52 @@
+# Runtime pilot for the Gillespie checks (login node, seconds). NOT used as validation evidence.
+# Its only purpose is to measure trajectories/second so that production sample sizes and the
+# Slurm budget can be fixed before any production simulation is run.
+name = "mc_pilot"
+description = "Runtime pilot: small samples at representative points; statistics not used."
+root_seed = 900001        # distinct from production seeds
+chunk = 200000
+max_events = 10000000
+
+[[points]]
+id = 1
+role = "pilot"
+mode = "rates"
+N = 30
+s_plus = 0.3
+s_minus = -0.2
+nu = 0.1
+models = ["exp", "erl2"]
+n_per_model = 2000
+
+[[points]]
+id = 2
+role = "pilot"
+mode = "rates"
+N = 100
+s_plus = 0.3
+s_minus = -0.2
+nu = 0.1
+models = ["exp", "erl2"]
+n_per_model = 2000
+
+[[points]]
+id = 3
+role = "pilot"
+mode = "rates"
+N = 100
+s_plus = 0.3
+s_minus = -0.2
+nu = 10.0
+models = ["exp", "erl2"]
+n_per_model = 2000
+
+[[points]]
+id = 4
+role = "pilot"
+mode = "attempts"
+N = 30
+s_plus = 0.3
+s_minus = -0.2
+nu = 0.1
+models = ["exp", "erl2"]
+n_per_model = 2000

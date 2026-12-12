@@ -1,0 +1,21 @@
+{
+  "python": "3.9.25",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.4",
+  "platform": "Linux-5.14.0-741.27.1.el9_9.x86_64-x86_64-with-glibc2.34",
+  "hostname": "submit00.mit.edu",
+  "src_sha256": "d3e27750707e6ba28f537fc51df07dd50f73474be682dc78200841da92661e5a",
+  "argv": [
+    "/work/submit/jiahaohu/bio/src/allele_memory/__main__.py",
+    "simulate",
+    "--config",
+    "configs/mc_pilot.toml"
+  ],
+  "threads": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "slurm": null
+}

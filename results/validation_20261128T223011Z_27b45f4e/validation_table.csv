@@ -1,0 +1,559 @@
+check,case,measured,tolerance,passed
+"b, d vanish at i=0, N",N=2 s=0.3,0.0,0.0,True
+b/d = e^s (rel),N=2 s=0.3,0.0,8.881784197001252e-16,True
+"b, d vanish at i=0, N",N=2 s=-0.2,0.0,0.0,True
+b/d = e^s (rel),N=2 s=-0.2,0.0,8.881784197001252e-16,True
+"b, d vanish at i=0, N",N=2 s=0,0.0,0.0,True
+b/d = e^s (rel),N=2 s=0,0.0,8.881784197001252e-16,True
+"b, d vanish at i=0, N",N=7 s=0.3,0.0,0.0,True
+b/d = e^s (rel),N=7 s=0.3,1.644946891325367e-16,8.881784197001252e-16,True
+"b, d vanish at i=0, N",N=7 s=-0.2,0.0,0.0,True
+b/d = e^s (rel),N=7 s=-0.2,1.3560294644500924e-16,8.881784197001252e-16,True
+"b, d vanish at i=0, N",N=7 s=0,0.0,0.0,True
+b/d = e^s (rel),N=7 s=0,0.0,8.881784197001252e-16,True
+"b, d vanish at i=0, N",N=100 s=0.3,0.0,0.0,True
+b/d = e^s (rel),N=100 s=0.3,3.289893782650734e-16,8.881784197001252e-16,True
+"b, d vanish at i=0, N",N=100 s=-0.2,0.0,0.0,True
+b/d = e^s (rel),N=100 s=-0.2,2.7120589289001848e-16,8.881784197001252e-16,True
+"b, d vanish at i=0, N",N=100 s=0,0.0,0.0,True
+b/d = e^s (rel),N=100 s=0,0.0,8.881784197001252e-16,True
+phi_i(s) vs mpmath (rel),s=1e-12 N=2,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=1e-12 N=10,2.220446049244762e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=1e-12 N=300,2.2278722902165917e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=1e-12 N=3000,1.626303256289615e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-1e-12 N=2,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=-1e-12 N=10,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=-1e-12 N=300,2.227872290218819e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-1e-12 N=3000,1.6263032611668984e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=1e-08 N=2,2.220446038148083e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=1e-08 N=10,1.3877787183314025e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=1e-08 N=300,2.220444383917025e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=1e-08 N=3000,1.626278880686108e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-1e-08 N=2,1.1102230301762716e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-1e-08 N=10,1.1102230523807327e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-1e-08 N=300,1.3010445520432446e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-1e-08 N=3000,1.6263276372578085e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=0.001 N=2,2.2193363811522093e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=0.001 N=10,1.3822442820616622e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=0.001 N=300,1.1245838973870526e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=0.001 N=3000,1.357947265910242e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-0.001 N=2,3.332335241357301e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-0.001 N=10,1.3933465863229745e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-0.001 N=300,1.5165122080291127e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-0.001 N=3000,1.2919934320064757e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=0.3 N=2,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=0.3 N=10,1.357947265910242e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=0.3 N=300,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=0.3 N=3000,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=-0.3 N=2,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=-0.3 N=10,1.8926565937650957e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-0.3 N=300,6.25956327695605e-15,1e-12,True
+phi_i(s) vs mpmath (rel),s=-0.3 N=3000,1.6726429818985705e-14,1e-12,True
+phi_i(s) vs mpmath (rel),s=2 N=2,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=2 N=10,1.1309368533487126e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=2 N=300,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=2 N=3000,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=-2 N=2,1.164215404488113e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-2 N=10,2.050875079827554e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-2 N=300,2.033214959262801e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-2 N=3000,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=5 N=2,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=5 N=10,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=5 N=300,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=5 N=3000,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=-5 N=2,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=-5 N=10,1.1633018894833033e-16,1e-12,True
+phi_i(s) vs mpmath (rel),s=-5 N=300,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=-5 N=3000,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=0 N=2,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=0 N=10,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=0 N=300,0.0,1e-12,True
+phi_i(s) vs mpmath (rel),s=0 N=3000,0.0,1e-12,True
+p_fast vs mpmath (rel),N=2,0.0,1e-12,True
+p_fast vs mpmath (rel),N=10,2.1636355071177838e-16,1e-12,True
+p_fast vs mpmath (rel),N=100,2.031620921372756e-16,1e-12,True
+p_fast vs mpmath (rel),N=300,1.8509705583457725e-16,1e-12,True
+symmetric s: N p_fast = 1 at N=2,s=0.05,0.0,8.881784197001252e-16,True
+symmetric s: N p_fast > 1 for N=3..40,s=0.05,0.00013882140264787068,> 0,True
+symmetric s: rho_j rho_{N-j} = 1,s=0.05 N=50,4.440892098500626e-16,1e-14,True
+symmetric s: N p_fast = 1 at N=2,s=0.25,0.0,8.881784197001252e-16,True
+symmetric s: N p_fast > 1 for N=3..40,s=0.25,0.003430476704752161,> 0,True
+symmetric s: rho_j rho_{N-j} = 1,s=0.25 N=50,4.440892098500626e-16,1e-14,True
+symmetric s: N p_fast = 1 at N=2,s=1,0.0,8.881784197001252e-16,True
+symmetric s: N p_fast > 1 for N=3..40,s=1,0.04635611995129363,> 0,True
+symmetric s: rho_j rho_{N-j} = 1,s=1 N=50,2.220446049250313e-16,1e-14,True
+neutral u=i/N,exp N=2 nu=0.001,1.1102230246251565e-16,1e-11,True
+neutral u=i/N,exp N=2 nu=1,0.0,1e-11,True
+neutral u=i/N,exp N=2 nu=1000,1.4432899320127035e-14,1e-11,True
+neutral u=i/N,exp N=3 nu=0.001,2.220446049250313e-16,1e-11,True
+neutral u=i/N,exp N=3 nu=1,2.220446049250313e-16,1e-11,True
+neutral u=i/N,exp N=3 nu=1000,2.3092638912203256e-14,1e-11,True
+neutral u=i/N,exp N=10 nu=0.001,4.440892098500626e-16,1e-11,True
+neutral u=i/N,exp N=10 nu=1,4.440892098500626e-16,1e-11,True
+neutral u=i/N,exp N=10 nu=1000,2.9753977059954195e-14,1e-11,True
+neutral u=i/N,exp N=100 nu=0.001,6.050715484207103e-14,1e-11,True
+neutral u=i/N,exp N=100 nu=1,9.880984919163893e-15,1e-11,True
+neutral u=i/N,exp N=100 nu=1000,4.197753256107717e-13,1e-11,True
+neutral u=i/N,exp N=300 nu=0.001,4.3876013933186186e-13,1e-11,True
+neutral u=i/N,exp N=300 nu=1,1.0769163338864018e-14,1e-11,True
+neutral u=i/N,exp N=300 nu=1000,5.551115123125783e-13,1e-11,True
+neutral u=i/N,erl2 N=2 nu=0.001,0.0,1e-11,True
+neutral u=i/N,erl2 N=2 nu=1,1.1102230246251565e-16,1e-11,True
+neutral u=i/N,erl2 N=2 nu=1000,1.715294573045867e-14,1e-11,True
+neutral u=i/N,erl2 N=3 nu=0.001,1.1102230246251565e-16,1e-11,True
+neutral u=i/N,erl2 N=3 nu=1,5.551115123125783e-17,1e-11,True
+neutral u=i/N,erl2 N=3 nu=1000,3.597122599785507e-14,1e-11,True
+neutral u=i/N,erl2 N=10 nu=0.001,9.992007221626409e-16,1e-11,True
+neutral u=i/N,erl2 N=10 nu=1,5.551115123125783e-16,1e-11,True
+neutral u=i/N,erl2 N=10 nu=1000,1.4210854715202004e-13,1e-11,True
+neutral u=i/N,erl2 N=100 nu=0.001,4.829470157119431e-14,1e-11,True
+neutral u=i/N,erl2 N=100 nu=1,3.1086244689504383e-15,1e-11,True
+neutral u=i/N,erl2 N=100 nu=1000,6.787903572558207e-13,1e-11,True
+neutral u=i/N,erl2 N=300 nu=0.001,3.397282455352979e-13,1e-11,True
+neutral u=i/N,erl2 N=300 nu=1,4.0967229608668276e-14,1e-11,True
+neutral u=i/N,erl2 N=300 nu=1000,4.7488679655316446e-12,1e-11,True
+constant selection u=phi_i(s),exp N=10 s=0.3 nu=0.001,1.4432899320127035e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=0.3 nu=0.001,9.992007221626409e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=0.3 nu=0.001,5.551115123125783e-16,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=0.3 nu=1,8.881784197001252e-16,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=0.3 nu=1,8.881784197001252e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=0.3 nu=1,2.220446049250313e-16,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=0.3 nu=1000,1.6497914145929826e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=0.3 nu=1000,1.3572476476042539e-13,1e-11,True
+constant selection Delta p = 0,N=10 s=0.3 nu=1000,5.1958437552457326e-14,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=0.3 nu=0.001,1.1657341758564144e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=0.3 nu=0.001,3.11972669919669e-14,1e-11,True
+constant selection Delta p = 0,N=100 s=0.3 nu=0.001,9.325873406851315e-15,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=0.3 nu=1,4.107825191113079e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=0.3 nu=1,6.328271240363392e-15,1e-11,True
+constant selection Delta p = 0,N=100 s=0.3 nu=1,7.771561172376096e-16,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=0.3 nu=1000,8.737455203799982e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=0.3 nu=1000,2.9387603461827894e-13,1e-11,True
+constant selection Delta p = 0,N=100 s=0.3 nu=1000,4.496403249731884e-15,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=0.3 nu=0.001,5.362377208939506e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=0.3 nu=0.001,6.106226635438361e-14,1e-11,True
+constant selection Delta p = 0,N=300 s=0.3 nu=0.001,8.215650382226158e-15,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=0.3 nu=1,7.327471962526033e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=0.3 nu=1,1.4210854715202004e-14,1e-11,True
+constant selection Delta p = 0,N=300 s=0.3 nu=1,3.219646771412954e-15,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=0.3 nu=1000,1.438849039914203e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=0.3 nu=1000,5.127009927718973e-13,1e-11,True
+constant selection Delta p = 0,N=300 s=0.3 nu=1000,2.0977664050292333e-13,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=-0.3 nu=0.001,3.885780586188048e-16,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=-0.3 nu=0.001,5.551115123125783e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=-0.3 nu=0.001,8.326672684688674e-17,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=-0.3 nu=1,2.7755575615628914e-16,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=-0.3 nu=1,6.661338147750939e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=-0.3 nu=1,3.122502256758253e-17,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=-0.3 nu=1000,3.5083047578154947e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=-0.3 nu=1000,5.651035195342047e-14,1e-11,True
+constant selection Delta p = 0,N=10 s=-0.3 nu=1000,6.5156213757688874e-15,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=-0.3 nu=0.001,4.531098133769124e-16,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=-0.3 nu=0.001,2.220446049250313e-16,1e-11,True
+constant selection Delta p = 0,N=100 s=-0.3 nu=0.001,4.0724713862743427e-16,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=-0.3 nu=1,2.220446049250313e-16,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=-0.3 nu=1,7.771561172376096e-16,1e-11,True
+constant selection Delta p = 0,N=100 s=-0.3 nu=1,1.5146129380243427e-28,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=-0.3 nu=1000,4.651834473179406e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=-0.3 nu=1000,1.9692580899288714e-14,1e-11,True
+constant selection Delta p = 0,N=100 s=-0.3 nu=1000,2.043465288884509e-26,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=-0.3 nu=0.001,8.017349607747131e-16,1e-11,False
+constant selection u=phi_i(s),erl2 N=300 s=-0.3 nu=0.001,5.551115123125783e-16,1e-11,True
+constant selection Delta p = 0,N=300 s=-0.3 nu=0.001,4.783874470147753e-16,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=-0.3 nu=1,2.220446049250313e-16,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=-0.3 nu=1,1.1102230246251565e-16,1e-11,True
+constant selection Delta p = 0,N=300 s=-0.3 nu=1,3.2626522339992623e-55,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=-0.3 nu=1000,4.629630012686903e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=-0.3 nu=1000,1.4099832412739488e-13,1e-11,True
+constant selection Delta p = 0,N=300 s=-0.3 nu=1000,2.25530835675199e-53,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=0.05 nu=0.001,8.881784197001252e-16,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=0.05 nu=0.001,8.881784197001252e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=0.05 nu=0.001,2.498001805406602e-16,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=0.05 nu=1,4.996003610813204e-16,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=0.05 nu=1,5.551115123125783e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=0.05 nu=1,1.3877787807814457e-17,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=0.05 nu=1000,1.0158540675320182e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=0.05 nu=1000,1.6064927166326015e-13,1e-11,True
+constant selection Delta p = 0,N=10 s=0.05 nu=1000,9.575673587391975e-15,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=0.05 nu=0.001,6.938893903907228e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=0.05 nu=0.001,8.204548151979907e-14,1e-11,True
+constant selection Delta p = 0,N=100 s=0.05 nu=0.001,8.631984016460592e-15,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=0.05 nu=1,5.88418203051333e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=0.05 nu=1,9.658940314238862e-15,1e-11,True
+constant selection Delta p = 0,N=100 s=0.05 nu=1,5.065392549852277e-16,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=0.05 nu=1000,4.086730953645201e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=0.05 nu=1000,2.253197628476755e-12,1e-11,True
+constant selection Delta p = 0,N=100 s=0.05 nu=1000,1.030980856242536e-13,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=0.05 nu=0.001,3.603783937933258e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=0.05 nu=0.001,2.785549568784518e-13,1e-11,True
+constant selection Delta p = 0,N=300 s=0.05 nu=0.001,7.258083023486961e-15,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=0.05 nu=1,6.572520305780927e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=0.05 nu=1,6.80566714095221e-14,1e-11,True
+constant selection Delta p = 0,N=300 s=0.05 nu=1,9.020562075079397e-17,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=0.05 nu=1000,1.0044187703783791e-12,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=0.05 nu=1000,1.2611023336717153e-12,1e-11,True
+constant selection Delta p = 0,N=300 s=0.05 nu=1000,7.888828479352128e-14,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=-0.05 nu=0.001,1.2212453270876722e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=-0.05 nu=0.001,4.996003610813204e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=-0.05 nu=0.001,2.7755575615628914e-16,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=-0.05 nu=1,1.1102230246251565e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=-0.05 nu=1,8.881784197001252e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=-0.05 nu=1,9.71445146547012e-17,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=-0.05 nu=1000,7.416289804496046e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=-0.05 nu=1000,3.6426417437951386e-13,1e-11,True
+constant selection Delta p = 0,N=10 s=-0.05 nu=1000,5.113964807179627e-14,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=-0.05 nu=0.001,9.43689570931383e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=-0.05 nu=0.001,1.2823075934420558e-14,1e-11,True
+constant selection Delta p = 0,N=100 s=-0.05 nu=0.001,2.8860377629391643e-15,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=-0.05 nu=1,3.1086244689504383e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=-0.05 nu=1,3.552713678800501e-15,1e-11,True
+constant selection Delta p = 0,N=100 s=-0.05 nu=1,3.7947076036992655e-19,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=-0.05 nu=1000,1.6209256159527285e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=-0.05 nu=1000,8.08242361927114e-14,1e-11,True
+constant selection Delta p = 0,N=100 s=-0.05 nu=1000,5.252959525692269e-16,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=-0.05 nu=0.001,4.801714581503802e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=-0.05 nu=0.001,4.3298697960381105e-15,1e-11,True
+constant selection Delta p = 0,N=300 s=-0.05 nu=0.001,1.7276947502583766e-15,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=-0.05 nu=1,1.9984014443252818e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=-0.05 nu=1,1.8318679906315083e-15,1e-11,True
+constant selection Delta p = 0,N=300 s=-0.05 nu=1,8.503416697045124e-22,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=-0.05 nu=1000,2.431388423929093e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=-0.05 nu=1000,5.221378884812111e-13,1e-11,True
+constant selection Delta p = 0,N=300 s=-0.05 nu=1000,2.5099968507309072e-20,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=1e-08 nu=0.001,1.6653345369377348e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=1e-08 nu=0.001,7.771561172376096e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=1e-08 nu=0.001,3.191891195797325e-16,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=1e-08 nu=1,8.881784197001252e-16,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=1e-08 nu=1,6.661338147750939e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=1e-08 nu=1,6.938893903907228e-17,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=1e-08 nu=1000,1.1024514634527804e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=1e-08 nu=1000,1.7263968032921184e-13,1e-11,True
+constant selection Delta p = 0,N=10 s=1e-08 nu=1000,4.2743586448068527e-14,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=1e-08 nu=0.001,6.661338147750939e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=1e-08 nu=0.001,4.440892098500626e-14,1e-11,True
+constant selection Delta p = 0,N=100 s=1e-08 nu=0.001,2.4077961846558082e-15,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=1e-08 nu=1,1.5654144647214707e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=1e-08 nu=1,2.2426505097428162e-14,1e-11,True
+constant selection Delta p = 0,N=100 s=1e-08 nu=1,2.7755575615628914e-17,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=1e-08 nu=1000,2.293165657363261e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=1e-08 nu=1000,5.557776461273534e-13,1e-11,True
+constant selection Delta p = 0,N=100 s=1e-08 nu=1000,1.260970494687541e-14,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=1e-08 nu=0.001,3.319566843629218e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=1e-08 nu=0.001,3.949063298591682e-13,1e-11,True
+constant selection Delta p = 0,N=300 s=1e-08 nu=0.001,6.730727086790012e-16,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=1e-08 nu=1,1.1290968160437842e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=1e-08 nu=1,5.617728504603292e-14,1e-11,True
+constant selection Delta p = 0,N=300 s=1e-08 nu=1,5.00901403688303e-16,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=1e-08 nu=1000,5.131450819817474e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=1e-08 nu=1000,9.859890681696015e-13,1e-11,True
+constant selection Delta p = 0,N=300 s=1e-08 nu=1000,1.5499754257852771e-15,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=-1e-08 nu=0.001,7.771561172376096e-16,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=-1e-08 nu=0.001,7.771561172376096e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=-1e-08 nu=0.001,1.3877787807814457e-16,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=-1e-08 nu=1,7.771561172376096e-16,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=-1e-08 nu=1,7.771561172376096e-16,1e-11,True
+constant selection Delta p = 0,N=10 s=-1e-08 nu=1,2.914335439641036e-16,<= bound,True
+constant selection u=phi_i(s),exp N=10 s=-1e-08 nu=1000,8.115730310009894e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=10 s=-1e-08 nu=1000,1.5265566588595902e-13,1e-11,True
+constant selection Delta p = 0,N=10 s=-1e-08 nu=1000,4.017619570362285e-14,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=-1e-08 nu=0.001,5.573319583618286e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=-1e-08 nu=0.001,6.628031457012185e-14,1e-11,True
+constant selection Delta p = 0,N=100 s=-1e-08 nu=0.001,2.6385144069607236e-15,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=-1e-08 nu=1,1.9984014443252818e-15,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=-1e-08 nu=1,1.1879386363489175e-14,1e-11,True
+constant selection Delta p = 0,N=100 s=-1e-08 nu=1,2.1684043449710089e-16,<= bound,True
+constant selection u=phi_i(s),exp N=100 s=-1e-08 nu=1000,1.375566327510569e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=100 s=-1e-08 nu=1000,4.331535130575048e-13,1e-11,True
+constant selection Delta p = 0,N=100 s=-1e-08 nu=1000,1.3565537582138631e-14,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=-1e-08 nu=0.001,4.269917752708352e-13,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=-1e-08 nu=0.001,3.9312997301976793e-13,1e-11,True
+constant selection Delta p = 0,N=300 s=-1e-08 nu=0.001,8.690964614643804e-16,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=-1e-08 nu=1,3.164135620181696e-14,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=-1e-08 nu=1,5.306866057708248e-14,1e-11,True
+constant selection Delta p = 0,N=300 s=-1e-08 nu=1,1.8561541192951836e-16,<= bound,True
+constant selection u=phi_i(s),exp N=300 s=-1e-08 nu=1000,1.5052403767867872e-12,1e-11,True
+constant selection u=phi_i(s),erl2 N=300 s=-1e-08 nu=1000,3.70448116626676e-12,1e-11,True
+constant selection Delta p = 0,N=300 s=-1e-08 nu=1000,3.804031742382641e-14,<= bound,True
+N=2 production rates b+d=1,s=-3,2.220446049250313e-16,8.881784197001252e-16,True
+N=2 production rates b+d=1,s=-2,1.1102230246251565e-16,8.881784197001252e-16,True
+N=2 production rates b+d=1,s=-0.25,0.0,8.881784197001252e-16,True
+N=2 production rates b+d=1,s=-0.2,0.0,8.881784197001252e-16,True
+N=2 production rates b+d=1,s=0,0.0,8.881784197001252e-16,True
+N=2 production rates b+d=1,s=0.25,0.0,8.881784197001252e-16,True
+N=2 production rates b+d=1,s=0.3,0.0,8.881784197001252e-16,True
+N=2 production rates b+d=1,s=1,0.0,8.881784197001252e-16,True
+N=2 production rates b+d=1,s=2,0.0,8.881784197001252e-16,True
+N=2 phase-conditioned closed form,"exp s=(0.3,-0.2) nu=0.001",5.551115123125783e-17,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(0.3,-0.2) nu=0.001",1.1102230246251565e-16,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(0.3,-0.2) nu=0.1",5.551115123125783e-17,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(0.3,-0.2) nu=0.1",1.1102230246251565e-16,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(0.3,-0.2) nu=1",0.0,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(0.3,-0.2) nu=1",0.0,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(0.3,-0.2) nu=10",5.551115123125783e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(0.3,-0.2) nu=10",2.220446049250313e-16,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(0.3,-0.2) nu=1000",6.994405055138486e-15,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(0.3,-0.2) nu=1000",1.4765966227514582e-14,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(0.25,-0.25) nu=0.001",0.0,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(0.25,-0.25) nu=0.001",0.0,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(0.25,-0.25) nu=0.1",1.1102230246251565e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(0.25,-0.25) nu=0.1",5.551115123125783e-17,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(0.25,-0.25) nu=1",5.551115123125783e-17,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(0.25,-0.25) nu=1",5.551115123125783e-17,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(0.25,-0.25) nu=10",4.996003610813204e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(0.25,-0.25) nu=10",2.220446049250313e-16,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(0.25,-0.25) nu=1000",6.772360450213455e-15,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(0.25,-0.25) nu=1000",1.4432899320127035e-14,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(1,-2) nu=0.001",1.1102230246251565e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(1,-2) nu=0.001",5.551115123125783e-17,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(1,-2) nu=0.1",5.551115123125783e-17,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(1,-2) nu=0.1",5.551115123125783e-17,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(1,-2) nu=1",0.0,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(1,-2) nu=1",5.551115123125783e-17,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(1,-2) nu=10",4.996003610813204e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(1,-2) nu=10",2.220446049250313e-16,1e-13,True
+N=2 phase-conditioned closed form,"exp s=(1,-2) nu=1000",5.88418203051333e-15,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"exp s=(1,-2) nu=1000",1.2212453270876722e-14,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(0.3,-0.2) nu=0.001",5.551115123125783e-17,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(0.3,-0.2) nu=0.001",0.0,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(0.3,-0.2) nu=0.1",2.220446049250313e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(0.3,-0.2) nu=0.1",0.0,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(0.3,-0.2) nu=1",5.551115123125783e-17,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(0.3,-0.2) nu=1",2.220446049250313e-16,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(0.3,-0.2) nu=10",1.1102230246251565e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(0.3,-0.2) nu=10",4.440892098500626e-16,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(0.3,-0.2) nu=1000",1.1213252548714081e-14,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(0.3,-0.2) nu=1000",1.765254609153999e-14,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(0.25,-0.25) nu=0.001",1.1102230246251565e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(0.25,-0.25) nu=0.001",5.551115123125783e-17,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(0.25,-0.25) nu=0.1",1.1102230246251565e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(0.25,-0.25) nu=0.1",0.0,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(0.25,-0.25) nu=1",5.551115123125783e-17,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(0.25,-0.25) nu=1",5.551115123125783e-17,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(0.25,-0.25) nu=10",1.1102230246251565e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(0.25,-0.25) nu=10",3.3306690738754696e-16,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(0.25,-0.25) nu=1000",1.0824674490095276e-14,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(0.25,-0.25) nu=1000",1.7208456881689926e-14,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(1,-2) nu=0.001",4.163336342344337e-17,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(1,-2) nu=0.001",0.0,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(1,-2) nu=0.1",1.1102230246251565e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(1,-2) nu=0.1",0.0,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(1,-2) nu=1",1.1102230246251565e-16,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(1,-2) nu=1",5.551115123125783e-17,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(1,-2) nu=10",5.551115123125783e-17,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(1,-2) nu=10",3.885780586188048e-16,1e-13,True
+N=2 phase-conditioned closed form,"erl2 s=(1,-2) nu=1000",9.270362255620057e-15,1e-13,True
+N=2 stationary (B+ + B-)/2 (environment-insensitive),"erl2 s=(1,-2) nu=1000",1.459943277382081e-14,1e-13,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=2 s=(0.3,-0.2) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=2 s=(0.3,-0.2) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=2 s=(0.3,-0.2) nu=0.37",0.0,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=2 s=(0.3,-0.2) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=2 s=(0.3,-0.2) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=2 s=(0.3,-0.2) nu=25",0.0,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=2 s=(0.7,-1.1) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=2 s=(0.7,-1.1) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=2 s=(0.7,-1.1) nu=0.37",0.0,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=2 s=(0.7,-1.1) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=2 s=(0.7,-1.1) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=2 s=(0.7,-1.1) nu=25",0.0,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=3 s=(0.3,-0.2) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=3 s=(0.3,-0.2) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=3 s=(0.3,-0.2) nu=0.37",1.2523949556021742e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=3 s=(0.3,-0.2) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=3 s=(0.3,-0.2) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=3 s=(0.3,-0.2) nu=25",7.568853837023273e-17,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=3 s=(0.7,-1.1) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=3 s=(0.7,-1.1) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=3 s=(0.7,-1.1) nu=0.37",1.1269394788748978e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=3 s=(0.7,-1.1) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=3 s=(0.7,-1.1) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=3 s=(0.7,-1.1) nu=25",9.599552592857459e-17,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=5 s=(0.3,-0.2) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=5 s=(0.3,-0.2) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=5 s=(0.3,-0.2) nu=0.37",1.5616828352078717e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=5 s=(0.3,-0.2) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=5 s=(0.3,-0.2) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=5 s=(0.3,-0.2) nu=25",1.0506718289388169e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=5 s=(0.7,-1.1) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=5 s=(0.7,-1.1) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=5 s=(0.7,-1.1) nu=0.37",1.462274840646221e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=5 s=(0.7,-1.1) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=5 s=(0.7,-1.1) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=5 s=(0.7,-1.1) nu=25",4.8153715060098043e-17,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=10 s=(0.3,-0.2) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=10 s=(0.3,-0.2) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=10 s=(0.3,-0.2) nu=0.37",8.269817688083103e-17,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=10 s=(0.3,-0.2) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=10 s=(0.3,-0.2) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=10 s=(0.3,-0.2) nu=25",8.881784197001253e-17,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=10 s=(0.7,-1.1) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=10 s=(0.7,-1.1) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=10 s=(0.7,-1.1) nu=0.37",7.785643521569149e-17,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"exp N=10 s=(0.7,-1.1) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"exp N=10 s=(0.7,-1.1) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"exp N=10 s=(0.7,-1.1) nu=25",9.51600391201311e-17,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=2 s=(0.3,-0.2) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=2 s=(0.3,-0.2) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=2 s=(0.3,-0.2) nu=0.37",0.0,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=2 s=(0.3,-0.2) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=2 s=(0.3,-0.2) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=2 s=(0.3,-0.2) nu=25",0.0,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=2 s=(0.7,-1.1) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=2 s=(0.7,-1.1) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=2 s=(0.7,-1.1) nu=0.37",0.0,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=2 s=(0.7,-1.1) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=2 s=(0.7,-1.1) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=2 s=(0.7,-1.1) nu=25",0.0,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=3 s=(0.3,-0.2) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=3 s=(0.3,-0.2) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=3 s=(0.3,-0.2) nu=0.37",1.0361584636572438e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=3 s=(0.3,-0.2) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=3 s=(0.3,-0.2) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=3 s=(0.3,-0.2) nu=25",9.93527594928375e-17,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=3 s=(0.7,-1.1) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=3 s=(0.7,-1.1) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=3 s=(0.7,-1.1) nu=0.37",9.487735484752421e-17,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=3 s=(0.7,-1.1) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=3 s=(0.7,-1.1) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=3 s=(0.7,-1.1) nu=25",8.821482606653259e-17,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=5 s=(0.3,-0.2) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=5 s=(0.3,-0.2) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=5 s=(0.3,-0.2) nu=0.37",2.0728210245427893e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=5 s=(0.3,-0.2) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=5 s=(0.3,-0.2) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=5 s=(0.3,-0.2) nu=25",4.2315442227054186e-17,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=5 s=(0.7,-1.1) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=5 s=(0.7,-1.1) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=5 s=(0.7,-1.1) nu=0.37",1.9552060685641957e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=5 s=(0.7,-1.1) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=5 s=(0.7,-1.1) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=5 s=(0.7,-1.1) nu=25",1.180483394153654e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=10 s=(0.3,-0.2) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=10 s=(0.3,-0.2) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=10 s=(0.3,-0.2) nu=0.37",1.5473491632406362e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=10 s=(0.3,-0.2) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=10 s=(0.3,-0.2) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=10 s=(0.3,-0.2) nu=25",1.049665405100148e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=10 s=(0.7,-1.1) nu=0.37",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=10 s=(0.7,-1.1) nu=0.37",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=10 s=(0.7,-1.1) nu=0.37",1.462274840646221e-16,1e-14,True
+sparse Q_T == loop-assembled dense Q_T (rel),"erl2 N=10 s=(0.7,-1.1) nu=25",0.0,1e-14,True
+off-diagonal entries >= 0,"erl2 N=10 s=(0.7,-1.1) nu=25",-0.0,0.0,True
+row sums = -(absorption rates),"erl2 N=10 s=(0.7,-1.1) nu=25",7.624338217848857e-17,1e-14,True
+sign pattern from matrix == env.signs,exp nu=0.001,0.0,0.0,True
+per-phase mean time to leave sign (x nu),exp nu=0.001,0.0,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign +1",exp nu=0.001,0.0,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign -1",exp nu=0.001,0.0,1e-12,True
+"stationary phases uniform, sign occupancy 1/2",exp nu=0.001,1.1102230246251565e-16,1e-12,True
+C(t) at t=pi/nu matches closed form,exp nu=0.001,7.589415207398531e-18,1e-12,True
+C(t) at t=pi/(2nu) matches closed form,exp nu=0.001,2.0816681711721685e-17,1e-12,True
+C(t) at t=0.21/nu matches closed form,exp nu=0.001,1.1102230246251565e-16,1e-12,True
+sign pattern from matrix == env.signs,exp nu=0.37,0.0,0.0,True
+per-phase mean time to leave sign (x nu),exp nu=0.37,0.0,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign +1",exp nu=0.37,2.220446049250313e-16,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign -1",exp nu=0.37,2.220446049250313e-16,1e-12,True
+"stationary phases uniform, sign occupancy 1/2",exp nu=0.37,0.0,1e-12,True
+C(t) at t=pi/nu matches closed form,exp nu=0.37,7.37257477290143e-18,1e-12,True
+C(t) at t=pi/(2nu) matches closed form,exp nu=0.37,1.3877787807814457e-17,1e-12,True
+C(t) at t=0.21/nu matches closed form,exp nu=0.37,0.0,1e-12,True
+sign pattern from matrix == env.signs,exp nu=1000,0.0,0.0,True
+per-phase mean time to leave sign (x nu),exp nu=1000,0.0,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign +1",exp nu=1000,0.0,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign -1",exp nu=1000,0.0,1e-12,True
+"stationary phases uniform, sign occupancy 1/2",exp nu=1000,0.0,1e-12,True
+C(t) at t=pi/nu matches closed form,exp nu=1000,7.37257477290143e-18,1e-12,True
+C(t) at t=pi/(2nu) matches closed form,exp nu=1000,1.3877787807814457e-17,1e-12,True
+C(t) at t=0.21/nu matches closed form,exp nu=1000,0.0,1e-12,True
+sign pattern from matrix == env.signs,erl2 nu=0.001,0.0,0.0,True
+per-phase mean time to leave sign (x nu),erl2 nu=0.001,0.0,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign +1",erl2 nu=0.001,0.0,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign -1",erl2 nu=0.001,0.0,1e-12,True
+"stationary phases uniform, sign occupancy 1/2",erl2 nu=0.001,1.1102230246251565e-16,1e-12,True
+C(t) at t=pi/nu matches closed form,erl2 nu=0.001,6.7220534694101275e-18,1e-12,True
+C(t) at t=pi/(2nu) matches closed form,erl2 nu=0.001,2.7755575615628914e-17,1e-12,True
+C(t) at t=0.21/nu matches closed form,erl2 nu=0.001,0.0,1e-12,True
+sign pattern from matrix == env.signs,erl2 nu=0.37,0.0,0.0,True
+per-phase mean time to leave sign (x nu),erl2 nu=0.37,0.0,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign +1",erl2 nu=0.37,3.3306690738754696e-16,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign -1",erl2 nu=0.37,3.3306690738754696e-16,1e-12,True
+"stationary phases uniform, sign occupancy 1/2",erl2 nu=0.37,1.1102230246251565e-16,1e-12,True
+C(t) at t=pi/nu matches closed form,erl2 nu=0.37,6.288372600415926e-18,1e-12,True
+C(t) at t=pi/(2nu) matches closed form,erl2 nu=0.37,2.0816681711721685e-17,1e-12,True
+C(t) at t=0.21/nu matches closed form,erl2 nu=0.37,2.220446049250313e-16,1e-12,True
+sign pattern from matrix == env.signs,erl2 nu=1000,0.0,0.0,True
+per-phase mean time to leave sign (x nu),erl2 nu=1000,0.0,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign +1",erl2 nu=1000,1.1102230246251565e-16,1e-12,True
+"fresh episode mean=1/nu, var=1/(k nu^2), sign -1",erl2 nu=1000,1.1102230246251565e-16,1e-12,True
+"stationary phases uniform, sign occupancy 1/2",erl2 nu=1000,5.551115123125783e-17,1e-12,True
+C(t) at t=pi/nu matches closed form,erl2 nu=1000,6.288372600415926e-18,1e-12,True
+C(t) at t=pi/(2nu) matches closed form,erl2 nu=1000,2.7755575615628914e-17,1e-12,True
+C(t) at t=0.21/nu matches closed form,erl2 nu=1000,2.220446049250313e-16,1e-12,True
+mutant<->resident relabeling,exp N=10 nu=0.01,1.1102230246251565e-15,<= bounds,True
+sign swap + half-cycle shift,exp N=10 nu=0.01,4.440892098500626e-16,<= bounds,True
+u nondecreasing in i,exp N=10 nu=0.01,0.0,0.0,True
+mutant<->resident relabeling,exp N=10 nu=1,7.216449660063518e-16,<= bounds,True
+sign swap + half-cycle shift,exp N=10 nu=1,2.220446049250313e-16,<= bounds,True
+u nondecreasing in i,exp N=10 nu=1,0.0,0.0,True
+mutant<->resident relabeling,exp N=10 nu=100,1.8096635301390052e-14,<= bounds,True
+sign swap + half-cycle shift,exp N=10 nu=100,9.658940314238862e-15,<= bounds,True
+u nondecreasing in i,exp N=10 nu=100,0.0,0.0,True
+mutant<->resident relabeling,exp N=50 nu=0.01,1.6930901125533637e-14,<= bounds,True
+sign swap + half-cycle shift,exp N=50 nu=0.01,1.3322676295501878e-15,<= bounds,True
+u nondecreasing in i,exp N=50 nu=0.01,0.0,0.0,True
+mutant<->resident relabeling,exp N=50 nu=1,4.440892098500626e-15,<= bounds,True
+sign swap + half-cycle shift,exp N=50 nu=1,1.2212453270876722e-14,<= bounds,True
+u nondecreasing in i,exp N=50 nu=1,0.0,0.0,True
+mutant<->resident relabeling,exp N=50 nu=100,1.0436096431476471e-14,<= bounds,True
+sign swap + half-cycle shift,exp N=50 nu=100,5.6288307348495437e-14,<= bounds,True
+u nondecreasing in i,exp N=50 nu=100,0.0,0.0,True
+mutant<->resident relabeling,erl2 N=10 nu=0.01,1.27675647831893e-15,<= bounds,True
+sign swap + half-cycle shift,erl2 N=10 nu=0.01,7.216449660063518e-16,<= bounds,True
+u nondecreasing in i,erl2 N=10 nu=0.01,0.0,0.0,True
+mutant<->resident relabeling,erl2 N=10 nu=1,1.27675647831893e-15,<= bounds,True
+sign swap + half-cycle shift,erl2 N=10 nu=1,6.106226635438361e-16,<= bounds,True
+u nondecreasing in i,erl2 N=10 nu=1,0.0,0.0,True
+mutant<->resident relabeling,erl2 N=10 nu=100,1.8096635301390052e-14,<= bounds,True
+sign swap + half-cycle shift,erl2 N=10 nu=100,1.5210055437364645e-14,<= bounds,True
+u nondecreasing in i,erl2 N=10 nu=100,0.0,0.0,True
+mutant<->resident relabeling,erl2 N=50 nu=0.01,1.3516965324811281e-14,<= bounds,True
+sign swap + half-cycle shift,erl2 N=50 nu=0.01,1.7208456881689926e-14,<= bounds,True
+u nondecreasing in i,erl2 N=50 nu=0.01,0.0,0.0,True
+mutant<->resident relabeling,erl2 N=50 nu=1,2.7755575615628914e-15,<= bounds,True
+sign swap + half-cycle shift,erl2 N=50 nu=1,3.3306690738754696e-15,<= bounds,True
+u nondecreasing in i,erl2 N=50 nu=1,0.0,0.0,True
+mutant<->resident relabeling,erl2 N=50 nu=100,2.942091015256665e-14,<= bounds,True
+sign swap + half-cycle shift,erl2 N=50 nu=100,4.3853809472693683e-14,<= bounds,True
+u nondecreasing in i,erl2 N=50 nu=100,0.0,0.0,True
+float error <= componentwise bound (mpmath 50 digits),exp N=6 nu=0.001,4.440892098500626e-16,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),exp N=6 nu=1,2.220446049250313e-16,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),exp N=6 nu=1000,5.762057497804562e-14,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),exp N=6 nu=100000,3.99003052820035e-12,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),exp N=10 nu=0.001,9.992007221626409e-16,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),exp N=10 nu=1,4.440892098500626e-16,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),exp N=10 nu=1000,1.673106098110111e-13,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),exp N=10 nu=100000,1.0225598146007542e-11,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),erl2 N=6 nu=0.001,6.661338147750939e-16,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),erl2 N=6 nu=1,4.440892098500626e-16,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),erl2 N=6 nu=1000,1.1379786002407855e-13,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),erl2 N=6 nu=100000,9.971246051065918e-12,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),erl2 N=10 nu=0.001,9.992007221626409e-16,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),erl2 N=10 nu=1,5.551115123125783e-16,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),erl2 N=10 nu=1000,1.0169642905566434e-13,<= bound,True
+float error <= componentwise bound (mpmath 50 digits),erl2 N=10 nu=100000,1.2853718089900212e-11,<= bound,True
+slow limit convergence slope (p_stat and phase-conditioned),exp N=30,0.9995865966563253,+1+-0.2,True
+fast limit convergence slope (p_stat and phase-conditioned),exp N=30,-1.0005445673822495,-1+-0.2,True
+slow limit convergence slope (p_stat and phase-conditioned),erl2 N=30,0.9999986044730619,+1+-0.2,True
+fast limit convergence slope (p_stat and phase-conditioned),erl2 N=30,-1.0002415210329092,-1+-0.2,True
+Delta p slow-end order,N=30,1.9988661775824283,+2+-0.2,True
+Delta p fast-end order,N=30,-1.0013546165318166,-1+-0.2,True
+slow limit convergence slope (p_stat and phase-conditioned),exp N=100,0.9993670672146908,+1+-0.2,True
+fast limit convergence slope (p_stat and phase-conditioned),exp N=100,-0.9972540300287746,-1+-0.2,True
+slow limit convergence slope (p_stat and phase-conditioned),erl2 N=100,0.9999971612838475,+1+-0.2,True
+fast limit convergence slope (p_stat and phase-conditioned),erl2 N=100,-0.998277994718836,-1+-0.2,True
+Delta p slow-end order,N=100,1.998410752353839,+2+-0.2,True
+Delta p fast-end order,N=100,-0.9935880423926122,-1+-0.2,True
+slow limit convergence slope (p_stat and phase-conditioned),exp N=300,0.9991651814302536,+1+-0.2,True
+fast limit convergence slope (p_stat and phase-conditioned),exp N=300,-1.0014692400702538,-1+-0.2,True
+slow limit convergence slope (p_stat and phase-conditioned),erl2 N=300,0.9999953183074874,+1+-0.2,True
+fast limit convergence slope (p_stat and phase-conditioned),erl2 N=300,-1.0009815176940409,-1+-0.2,True
+Delta p slow-end order,N=300,1.9979858427428776,+2+-0.2,True
+Delta p fast-end order,N=300,-1.0019552335551147,-1+-0.2,True

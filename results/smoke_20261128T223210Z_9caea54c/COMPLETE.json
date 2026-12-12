@@ -1,0 +1,36 @@
+{
+  "run_id": "smoke_20261128T223210Z_9caea54c",
+  "name": "smoke",
+  "config_hash": "9caea54c",
+  "summary": {
+    "n_solves": 2,
+    "all_range_ok": true,
+    "max_residual_inf": 3.552713678800501e-15,
+    "max_p_stat_bound": 2.462698722043311e-13,
+    "max_u_bound_grid": 1.5929755075182908e-12,
+    "n_crossings": 0,
+    "dp_min": -0.006570298547291964,
+    "dp_min_at": {
+      "N": 30,
+      "nu": 0.1
+    },
+    "dp_max": -0.006570298547291964,
+    "dp_max_at": {
+      "N": 30,
+      "nu": 0.1
+    },
+    "n_unresolved_grid": 0
+  },
+  "files": {
+    "config.toml": "7c8dcc8c5fdb55defe77b8ac1eceb5f38cec99dcfae6068eb6c966aa2b712de1",
+    "contrast.csv": "d4a59ef1c99fbe04328dc765844888085c1d3174b58810aec5040e42de5bf875",
+    "crossings.csv": "909ca7b59afdf809e12d29acdc04f12e9e7636da858ce19ba2dca9b5abc4410c",
+    "full_u_N30.npz": "644638c71296c5e1d7522f5ba3156fdff3d641acd58e09392a032e7c48408390",
+    "limits.csv": "9ca6b48a15aa6f95ff3f514d8567f4eb39d6f6e887613176435220127c375f5a",
+    "params.json": "a8aa31a6043d556cb3fc472307dd40f7e290b95a290357e90bf72336c4ee0acd",
+    "points.csv": "3c0fc6b4bbc195135c9eec289f17112a49dcc28e51dd1eb6c6366169bdba193d",
+    "run_meta.json": "83c56d05fca1a5f6c23b545af898c7ac98af8a873ad6d25d11a5938411aedde9",
+    "runtime.json": "b3584f3fc9cd6e46555cdef364d2d43deddcbcc3f302d7fd724712884f1714a3",
+    "versions.json": "5a7c356b91531c31702af5750e0997038355f22e91757e3e2556e8ad0570d169"
+  }
+}
